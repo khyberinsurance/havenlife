@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>How Much Life Insurance Do You Need? The DIME Calculator Method</title>
+<meta name="description" content="The DIME method finds your life insurance number in 60 seconds: debts, income, mortgage, education. Worked example included. No email required."/>
+<link rel="canonical" href="https://khyberinsurance.github.io/havenlife/blog/how-much-life-insurance-dime.html"/>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "author": {
+    "@type": "Organization",
+    "name": "HavenLife Guide",
+    "url": "https://khyberinsurance.github.io/havenlife/"
+  },
+  "dateModified": "2026-11-26",
+  "datePublished": "2026-11-26",
+  "description": "The DIME method finds your life insurance number in 60 seconds: debts, income, mortgage, education. Worked example included — no email required.",
+  "headline": "How Much Life Insurance Do You Need? The DIME Calculator Method",
+  "inLanguage": "en",
+  "mainEntityOfPage": "https://khyberinsurance.github.io/havenlife/blog/how-much-life-insurance-dime.html",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HavenLife Guide",
+    "url": "https://khyberinsurance.github.io/havenlife/"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        paper: '#FAF7F2',
+        cream: '#FFFDF8',
+        ink: '#20302C',
+        inksoft: '#5C6B66',
+        teal: { DEFAULT: '#0F766E', deep: '#0B5A54', soft: '#E3EFEB', pale: '#F0F7F4' },
+        amber: { DEFAULT: '#F4A900', soft: '#FDF3D7', deep: '#9A6B00' },
+        sage: { DEFAULT: '#7FA98C', soft: '#E9F0E7' },
+        line: '#E8E0D2'
+      },
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        body: ['Inter', 'system-ui', 'sans-serif']
+      },
+      boxShadow: {
+        card: '0 1px 3px rgba(31,48,44,.06), 0 10px 28px -14px rgba(31,48,44,.25)',
+        lift: '0 2px 6px rgba(31,48,44,.08), 0 18px 36px -14px rgba(31,48,44,.28)'
+      }
+    }
+  }
+};
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; }
+  ::selection { background: #F4A900; color: #20302C; }
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
+  }
+  a, button { -webkit-tap-highlight-color: transparent; }
+  .tab-active { color: #0F766E; }
+  .tab-active svg { stroke: #0F766E; }
+  /* Editorial article typography */
+  .article-body { font-size: 1.075rem; line-height: 1.85; color: #20302C; }
+  .article-body > p { margin: 0 0 1.4em; }
+  .article-body h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.75rem; line-height: 1.25; letter-spacing: -0.01em; margin: 1.8em 0 0.6em; color: #20302C; }
+  .article-body h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.35rem; line-height: 1.3; margin: 1.6em 0 0.5em; color: #20302C; }
+  .article-body h4 { font-weight: 700; font-size: 1.05rem; margin: 1.4em 0 0.4em; }
+  .article-body a { color: #0F766E; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+  .article-body a:hover { color: #0B5A54; }
+  .article-body ul, .article-body ol { margin: 0 0 1.4em; padding-left: 1.4em; }
+  .article-body li { margin-bottom: 0.5em; }
+  .article-body li::marker { color: #0F766E; font-weight: 700; }
+  .article-body strong { font-weight: 700; }
+  .article-body blockquote { border-left: 4px solid #F4A900; background: #FDF3D7; border-radius: 0 1rem 1rem 0; padding: 1rem 1.25rem; margin: 1.6em 0; font-family: 'Fraunces', Georgia, serif; font-size: 1.15rem; line-height: 1.6; }
+  .article-body blockquote p { margin: 0; }
+  .article-body table { width: 100%; border-collapse: collapse; margin: 1.6em 0; font-size: 0.95rem; display: block; overflow-x: auto; }
+  .article-body th { background: #E3EFEB; color: #0B5A54; text-align: left; font-weight: 700; padding: 0.7rem 0.9rem; white-space: nowrap; }
+  .article-body td { padding: 0.7rem 0.9rem; border-bottom: 1px solid #E8E0D2; vertical-align: top; }
+  .article-body tr:nth-child(even) td { background: #FFFDF8; }
+  .article-body figure { margin: 1.8em 0; }
+  .article-body figure img { border-radius: 1.25rem; width: 100%; height: auto; }
+  .article-body figcaption { font-size: 0.85rem; color: #5C6B66; text-align: center; margin-top: 0.6em; }
+  .article-body hr { border: none; border-top: 1px solid #E8E0D2; margin: 2.2em 0; }
+  .faq-item summary { cursor: pointer; font-weight: 600; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+</head>
+<body class="bg-paper font-body text-ink min-h-screen flex flex-col overflow-x-hidden">
+
+<!-- ============ MASTHEAD ============ -->
+<header id="masthead" class="sticky top-0 z-50 bg-paper/92 backdrop-blur border-b border-line transition-shadow duration-300">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="flex items-center justify-between h-16 gap-3">
+      <a href="https://khyberinsurance.github.io/havenlife/" class="flex items-center gap-2.5 shrink-0" aria-label="HavenLife Guide — home">
+        <span class="w-9 h-9 rounded-full bg-teal text-cream font-display font-semibold text-lg flex items-center justify-center leading-none" aria-hidden="true">H</span>
+        <span class="leading-none">
+          <span class="font-display font-semibold text-[1.35rem] tracking-tight block">HavenLife <span class="text-teal">Guide</span></span>
+          <span class="hidden sm:block text-[10px] font-semibold uppercase tracking-[0.14em] text-inksoft mt-0.5">Independent Life Insurance &amp; Advisory</span>
+        </span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-[15px] font-medium" aria-label="Main navigation">
+        <a href="https://khyberinsurance.github.io/havenlife/" class="text-inksoft hover:text-ink transition-colors">Home</a>
+        <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="text-teal font-semibold" aria-current="page">Guides</a>
+        <a href="https://khyberinsurance.github.io/havenlife/#tools" class="text-inksoft hover:text-ink transition-colors">Tools</a>
+        <a href="https://khyberinsurance.github.io/havenlife/#costs" class="text-inksoft hover:text-ink transition-colors">Compare</a>
+        <a href="https://khyberinsurance.github.io/havenlife/#stages" class="text-inksoft hover:text-ink transition-colors">Life Stages</a>
+      </nav>
+      <a href="https://khyberinsurance.github.io/havenlife/#calculator" class="shrink-0 inline-flex items-center gap-1.5 bg-amber hover:bg-amber-soft text-ink text-sm font-semibold px-3.5 py-2.5 rounded-full transition-colors">
+        Find your number
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="flex-1 w-full">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-4">
+    <!-- Breadcrumb -->
+    <nav class="text-sm text-inksoft mb-6" aria-label="Breadcrumb">
+      <a href="https://khyberinsurance.github.io/havenlife/" class="hover:text-teal transition-colors">Home</a>
+      <span class="mx-1.5" aria-hidden="true">/</span>
+      <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-teal transition-colors">Guides</a>
+      <span class="mx-1.5" aria-hidden="true">/</span>
+      <span class="text-ink font-medium">Coverage Planning</span>
+    </nav>
+
+    <!-- Article header -->
+    <p class="text-xs font-bold uppercase tracking-[0.16em] text-teal mb-3">Coverage Planning</p>
+    <h1 class="font-display font-semibold tracking-tight leading-[1.08] text-4xl sm:text-5xl">How Much Life Insurance Do You Need? The DIME Calculator Method</h1>
+    <div class="mt-6 flex items-center gap-3 pb-6 border-b border-line">
+      <span class="w-10 h-10 rounded-full bg-sage-soft text-teal-deep font-display font-semibold flex items-center justify-center text-sm" aria-hidden="true">HG</span>
+      <div class="text-sm">
+        <p class="font-semibold">HavenLife Guide Editorial Team</p>
+        <p class="text-inksoft">November 26, 2026 &middot; 15 min read &middot; HavenLife Guide</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Article body -->
+  <article class="max-w-3xl mx-auto px-4 sm:px-6 pb-6">
+    <div class="article-body">
+      <p class="dropcap">The DIME method adds up your debts, income replacement, mortgage, and education costs to give you a coverage number built from your real life, in about 60 seconds, with no email required.</p>
+<div class="bg-primary-container/60 rounded-2xl p-5 md:p-6 mb-10"><p class="font-bold text-on-surface mb-2">Key takeaways</p><ul class="list-disc pl-5 space-y-1 text-on-surface-variant leading-relaxed"><li>DIME = <strong class="text-on-surface">Debts + Income replacement + Mortgage + Education</strong>. Add the four and you have your coverage number.</li><li>Most families with a mortgage and young children need $500,000-$1,500,000 of coverage.</li><li>Income replacement is usually the biggest piece: your annual income × 10 years is the standard starting point.</li><li>Add $10,000-$15,000 for final expenses, and subtract savings you already have.</li><li>Recalculate after every major life event: a child, a house, a pay rise, or paying off the mortgage.</li></ul></div>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Most families with a mortgage and young children need somewhere between <strong class="text-on-surface">$500,000 and $1,500,000</strong> of life insurance. DIME is a quick way to find your exact number. It adds up four things your family would need if your income stopped tomorrow: your <strong class="text-on-surface">Debts</strong>, your <strong class="text-on-surface">Income</strong> replacement, your <strong class="text-on-surface">Mortgage</strong>, and your children's <strong class="text-on-surface">Education</strong> costs. Add the four together and you have a coverage amount built from your real life, not a guess.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">The whole calculation takes about 60 seconds once you know your numbers, and you can do it free below with our DIME calculator. No email address, no phone number, no agent calling you afterwards. Each letter of DIME is explained below, with a full family example, a comparison with the popular 10x income rule, and adjustments for single people, stay-at-home parents, and business owners. If you want the short version first, our <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-cost-per-month.html">guide to what life insurance costs per month</a> shows what the coverage you calculate here actually costs to buy.</p>
+<h2 class="text-2xl font-bold text-on-surface mt-10 mb-4">What is the DIME method?</h2>
+<p class="mb-4 leading-relaxed text-on-surface-variant">DIME is a simple framework financial planners use to estimate life insurance needs. Each letter stands for a category of financial obligation your family would face if you died:</p>
+<ul class="list-disc pl-6 mb-4 leading-relaxed text-on-surface-variant space-y-2">
+<li><strong class="text-on-surface">D: Debt:</strong> everything you owe except your mortgage, such as credit cards, car loans, student loans, and personal loans.</li>
+<li><strong class="text-on-surface">I: Income:</strong> the income your family would need to replace, usually 10 years of your salary, or your salary multiplied by the number of years until your youngest child becomes an adult.</li>
+<li><strong class="text-on-surface">M: Mortgage:</strong> the remaining balance on your home loan, so your family can stay in the house without your income.</li>
+<li><strong class="text-on-surface">E: Education:</strong> the cost of college or other education for each child.</li>
+</ul>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Add D + I + M + E and the total is your recommended coverage amount. The method is popular because it is transparent: you can see exactly where every dollar comes from, and you can argue with any part of it. If your children are grown, the E is zero. If you rent, the M is zero. The formula bends to fit your life instead of forcing your life into a rule of thumb.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">DIME is not perfect. It does not account for existing savings, a working spouse's income, Social Security survivor benefits, or final expenses such as a funeral. Most planners treat those as adjustments after the DIME total, and we cover them later in this article. But as a starting point, DIME is far more accurate than the two shortcuts people usually use: guessing, or buying whatever round number an agent suggests.</p>
+<h2 class="text-2xl font-bold text-on-surface mt-10 mb-4">D: Add up your debts</h2>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Start with every debt except your mortgage, because the mortgage gets its own letter. Pull up your statements and add together credit card balances, car loans, student loans, personal loans, medical debt, and any money you owe family members. Use the current balances, not the original loan amounts.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">A family with $18,000 in credit card debt, a $22,000 car loan, and $35,000 in student loans owes $75,000. If that debt is not covered, the surviving spouse inherits the payments on a single income, which is exactly when money is tightest. Some debts disappear at death, such as federal student loans, which are discharged when the borrower dies. Private student loans are different: some lenders discharge them, some do not, and co-signed loans can pass to the co-signer. Check your loan terms rather than assuming.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Do not include debts your family would not have to pay, such as a loan that is already insured or a debt that is solely in a deceased spouse's name in a state where the survivor is not liable. When in doubt, include it: overestimating by a few thousand dollars costs almost nothing in premium, while underestimating leaves a real bill behind. Keeping a running tally of what you owe and own helps here. Our sister resource, the <a class="text-primary font-semibold hover:underline" href="https://dastideals.42web.io/">Net Worth Tracker 2027</a>, is a spreadsheet that lists every debt and asset in one place, which makes the D in DIME a five-minute job instead of an afternoon of digging through statements. Use code WELCOME10 at checkout for 10% off.</p>
+<h2 class="text-2xl font-bold text-on-surface mt-10 mb-4">I: Replace your income</h2>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Income replacement is usually the largest part of the DIME total, and it is the part people get wrong most often. The standard approach is to multiply your annual gross income by the number of years your family would need support. Ten years is the common default, because it covers a child from birth to age 10, or gives a spouse a decade to adjust, retrain, or rebuild. Some planners use the number of years until the youngest child turns 18 or 21 instead.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Use your gross income, not your take-home pay. Your family will still need to cover taxes, and the life insurance payout itself is generally income-tax-free to the beneficiary, which works in your favour. If you earn $80,000 a year and choose 10 years of replacement, the I in your DIME calculation is $800,000. If you earn $120,000, it is $1,200,000. That is why the total can look large: it is meant to replace a decade of earnings, not a year.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">A few adjustments are worth making here. If your spouse works and earns enough to cover the mortgage and basic bills, you may need fewer years of replacement. If your spouse earns little or nothing, or would need to stop working to care for young children, you may need more. Self-employed people should use an average of the last three years of income, not the best year, because freelance income fluctuates. And if you expect a pension or Social Security survivor benefit, you can subtract a reasonable estimate of that, though most planners advise against subtracting it in full because the amounts are uncertain and the rules change. For gig workers and freelancers, who often have uneven income and no employer life insurance, we have a dedicated guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-gig-workers.html">life insurance for gig workers</a>.</p>
+<h2 class="text-2xl font-bold text-on-surface mt-10 mb-4">M: Pay off the mortgage</h2>
+<p class="mb-4 leading-relaxed text-on-surface-variant">The mortgage is usually a family's single largest debt, so it gets its own letter. Use your remaining balance, not the original loan amount and not the home's value. If you owe $260,000 on a house worth $420,000, the M is $260,000. Your family should be able to keep the house without your income.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">If you rent, the M is zero, but consider adding a year or two of rent instead. A renter's family still needs a place to live, and a lump sum for housing costs is the rental equivalent of paying off a mortgage. Some planners add 12 to 24 months of rent to the DIME total for renters. If you own your home outright, the M is also zero, though you may want to add a small amount for property taxes and maintenance.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">One common question is whether to include the mortgage at all if your spouse could keep paying it. Most surviving spouses cannot keep up a mortgage, childcare, and daily expenses on one income, especially in the first year. Including the mortgage is the conservative choice, and it is the choice most financial planners recommend. You can always reduce the total later if your situation changes.</p>
+<h2 class="text-2xl font-bold text-on-surface mt-10 mb-4">E: Fund your children's education</h2>
+<p class="mb-4 leading-relaxed text-on-surface-variant">The final letter covers education costs for each child. The usual figure is the cost of a four-year college degree at a public university, which is roughly $100,000 to $120,000 per child in 2026 when you include tuition, room, board, and books. Private universities cost far more, often $250,000 or more per child. Choose the figure that matches your family's realistic plan, not the most expensive possible option.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">If your children are already in college, count only the remaining years. If they are toddlers, count the full amount. If you have no children, or your children are financially independent, the E is zero. Some families also include trade school, graduate school, or a wedding fund here, but the standard definition is college costs only. Keep it simple and defensible: one number per child, based on the type of school you would actually want them to attend.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Education is the most optional part of DIME, and it is the first place to trim if the total feels too high. A family can cut the E entirely and still have a solid policy that covers debts, income, and the mortgage. But if paying for college matters to you, including it covers that cost too.</p>
+<h2 class="text-2xl font-bold text-on-surface mt-10 mb-4">Worked example: the DIME method for a real family</h2>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Meet the Rivera family. Maria is 34, earns $95,000 a year, and is the main earner. Her husband Tom works part-time and earns $28,000. They have two children, ages 4 and 7, a mortgage balance of $285,000, a car loan of $14,000, and $9,000 in credit card debt. They want both children to be able to attend a public university. Here is their DIME calculation:</p>
+<div class="overflow-x-auto mb-6"><table class="w-full text-sm border border-outline-variant/40 rounded-lg overflow-hidden">
+<thead><tr class="bg-surface-container text-left"><th class="px-4 py-3 font-bold text-on-surface">DIME component</th><th class="px-4 py-3 font-bold text-on-surface">Rivera family figures</th><th class="px-4 py-3 font-bold text-on-surface">Amount</th></tr></thead>
+<tbody class="text-on-surface-variant">
+<tr class="border-t border-outline-variant/30"><td class="px-4 py-3"><strong class="text-on-surface">D: Debts</strong></td><td class="px-4 py-3">Car loan $14,000 + credit cards $9,000</td><td class="px-4 py-3">$23,000</td></tr>
+<tr class="border-t border-outline-variant/30"><td class="px-4 py-3"><strong class="text-on-surface">I: Income</strong></td><td class="px-4 py-3">$95,000 × 10 years</td><td class="px-4 py-3">$950,000</td></tr>
+<tr class="border-t border-outline-variant/30"><td class="px-4 py-3"><strong class="text-on-surface">M: Mortgage</strong></td><td class="px-4 py-3">Remaining balance</td><td class="px-4 py-3">$285,000</td></tr>
+<tr class="border-t border-outline-variant/30"><td class="px-4 py-3"><strong class="text-on-surface">E: Education</strong></td><td class="px-4 py-3">2 children × $100,000 public university</td><td class="px-4 py-3">$200,000</td></tr>
+<tr class="border-t border-outline-variant/30 bg-surface-container-low"><td class="px-4 py-3"><strong class="text-on-surface">Total recommended coverage</strong></td><td class="px-4 py-3">D + I + M + E</td><td class="px-4 py-3"><strong class="text-on-surface">$1,458,000</strong></td></tr>
+</tbody></table></div>
+<p class="mb-4 leading-relaxed text-on-surface-variant">The Riveras need about $1.46 million of coverage, which they would round to a $1.5 million term policy. That number looks large. The monthly cost is lower than many people expect. A healthy 34-year-old non-smoker can often buy $1.5 million of 20-year term life for roughly $60 to $90 a month (example ranges, November 2026). That is less than most families spend on streaming services and takeaway coffee combined. For the exact prices by age and health, see our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/cheapest-1m-term-life-30s.html">the cheapest way to get $1M in term life coverage in your 30s</a>.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">The DIME total does not include funeral costs, which average $7,000 to $12,000 in the United States. Most planners add $10,000 to $15,000 for final expenses on top of the DIME total. The Riveras also have $40,000 in savings, which they could subtract, bringing their need to about $1.42 million. Every dollar in the total has a reason behind it.</p>
+<h2 class="text-2xl font-bold text-on-surface mt-10 mb-4">Try the DIME calculator</h2>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Enter your own numbers below. The calculator adds your debts, income replacement, mortgage, and education costs, then adds $10,000 for final expenses. Everything stays in your browser; nothing is sent anywhere.</p>
+<div class="bg-surface-container-low rounded-2xl p-5 md:p-6 mb-6">
+<div class="grid md:grid-cols-2 gap-4">
+<div><label class="block text-sm font-bold text-on-surface mb-1" for="dime-debt">Debts (excluding mortgage) $</label><input id="dime-debt" type="number" min="0" value="23000" class="w-full border border-outline-variant rounded-lg px-3 py-2 bg-surface text-on-surface"/></div>
+<div><label class="block text-sm font-bold text-on-surface mb-1" for="dime-income">Annual gross income $</label><input id="dime-income" type="number" min="0" value="95000" class="w-full border border-outline-variant rounded-lg px-3 py-2 bg-surface text-on-surface"/></div>
+<div><label class="block text-sm font-bold text-on-surface mb-1" for="dime-years">Years of income to replace</label><input id="dime-years" type="number" min="1" max="30" value="10" class="w-full border border-outline-variant rounded-lg px-3 py-2 bg-surface text-on-surface"/></div>
+<div><label class="block text-sm font-bold text-on-surface mb-1" for="dime-mortgage">Remaining mortgage $</label><input id="dime-mortgage" type="number" min="0" value="285000" class="w-full border border-outline-variant rounded-lg px-3 py-2 bg-surface text-on-surface"/></div>
+<div><label class="block text-sm font-bold text-on-surface mb-1" for="dime-edu">Education cost per child $</label><input id="dime-edu" type="number" min="0" value="100000" class="w-full border border-outline-variant rounded-lg px-3 py-2 bg-surface text-on-surface"/></div>
+<div><label class="block text-sm font-bold text-on-surface mb-1" for="dime-kids">Number of children</label><input id="dime-kids" type="number" min="0" max="10" value="2" class="w-full border border-outline-variant rounded-lg px-3 py-2 bg-surface text-on-surface"/></div>
+</div>
+<button onclick="calcDime()" class="mt-4 bg-secondary-container hover:bg-secondary-fixed-dim text-on-secondary-container font-bold px-5 py-2.5 rounded-lg transition-colors">Calculate my coverage</button>
+<div id="dime-result" class="mt-4 text-on-surface"></div>
+</div>
+<script>
+function calcDime(){
+  var d = parseFloat(document.getElementById('dime-debt').value)||0;
+  var inc = parseFloat(document.getElementById('dime-income').value)||0;
+  var yrs = parseFloat(document.getElementById('dime-years').value)||0;
+  var m = parseFloat(document.getElementById('dime-mortgage').value)||0;
+  var e = parseFloat(document.getElementById('dime-edu').value)||0;
+  var k = parseFloat(document.getElementById('dime-kids').value)||0;
+  var i = inc*yrs, edu = e*k, funeral = 10000;
+  var total = d+i+m+edu+funeral;
+  var fmt = function(n){return '$'+Math.round(n).toLocaleString('en-US');};
+  document.getElementById('dime-result').innerHTML =
+    '<p class="font-bold text-lg mb-2">Recommended coverage: '+fmt(total)+'</p>' +
+    '<p class="text-sm text-on-surface-variant">Debts '+fmt(d)+' + Income '+fmt(i)+' ('+yrs+' years) + Mortgage '+fmt(m)+' + Education '+fmt(edu)+' + Final expenses '+fmt(funeral)+'.</p>' +
+    '<p class="text-sm text-on-surface-variant mt-2">This is an estimate based on the DIME method. Round to the nearest $50,000 or $100,000 when you shop for a policy, and re-check the number whenever your income, mortgage, or family changes.</p>';
+}
+</script>
+<h2 class="text-2xl font-bold text-on-surface mt-10 mb-4">DIME vs the 10x income rule</h2>
+<p class="mb-4 leading-relaxed text-on-surface-variant">The best-known shortcut in life insurance is the 10x rule: buy ten times your annual income. It is quick and easy to remember, and it is often wrong. For the Rivera family, 10x income gives $950,000, which is about $500,000 short of their DIME total. The gap is the mortgage and the children's education, which the 10x rule ignores entirely. A family that buys on the 10x rule and then loses the main earner can find that the payout covers income replacement but leaves the mortgage unpaid and college unfunded.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">The 10x rule can also overshoot. A single person with no mortgage, no children, and no debts might need only enough to cover funeral costs and a small legacy, perhaps $50,000 to $100,000. Ten times their income would be $600,000 or more, which is money spent on premiums for coverage nobody needs. DIME handles both cases correctly because it starts from actual obligations instead of a multiple.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">There is one situation where the 10x rule is useful: as a sanity check. If your DIME total is wildly different from 10x your income, look for the reason. A DIME total far above 10x usually means a large mortgage or several children heading to college, which is legitimate. A DIME total far below 10x usually means you rent, have no children, and carry little debt, which is also legitimate. Use the rule as a rough check, not as the plan.</p>
+<h2 class="text-2xl font-bold text-on-surface mt-10 mb-4">Adjusting DIME for your situation</h2>
+<h3 class="text-xl font-bold text-on-surface mt-8 mb-3">If you are single with no dependents</h3>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Your DIME total will be small, and that is correct. Add your debts, $10,000 to $15,000 for final expenses, and any amount you want to leave to parents, siblings, or a charity. If nobody depends on your income, you may not need income replacement at all. Many single people buy a small term policy simply to avoid leaving funeral costs to their family.</p>
+<h3 class="text-xl font-bold text-on-surface mt-8 mb-3">If you are a stay-at-home parent</h3>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Stay-at-home parents need life insurance too, and DIME needs a tweak to measure their contribution. A stay-at-home parent's unpaid work, childcare, cooking, cleaning, transport, and household management, would cost $50,000 to $70,000 a year to replace with paid help. Multiply that replacement cost by the years until the youngest child is independent, add debts and the mortgage share, and you have a real number. Our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-stay-at-home-parents.html">life insurance for stay-at-home parents</a> works through the full calculation.</p>
+<h3 class="text-xl font-bold text-on-surface mt-8 mb-3">If you are a business owner</h3>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Business owners should add business debts they have personally guaranteed, and consider whether the business would survive without them. Key-person insurance and buy-sell agreements are separate products, but the personal DIME calculation should still include any personal guarantees, because the bank will collect from the estate either way.</p>
+<h3 class="text-xl font-bold text-on-surface mt-8 mb-3">If you already have coverage through work</h3>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Employer life insurance is usually one to two times your salary, which covers only a fraction of a DIME total, and it disappears when you change jobs. Count it as a subtraction from your DIME total. It is not a whole plan on its own. If you leave your job, the coverage ends. We explain what happens to coverage when you switch employers in our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-job-change.html">life insurance when you change jobs</a>.</p>
+<h2 class="text-2xl font-bold text-on-surface mt-10 mb-4">Common DIME mistakes</h2>
+<ul class="list-disc pl-6 mb-4 leading-relaxed text-on-surface-variant space-y-2">
+<li><strong class="text-on-surface">Using take-home pay instead of gross income.</strong> Your family's expenses are based on gross income, and the payout is generally tax-free, so gross is the right input.</li>
+<li><strong class="text-on-surface">Forgetting the mortgage.</strong> It is the biggest single item for most families, and leaving it out is the most common reason DIME totals come out too low.</li>
+<li><strong class="text-on-surface">Counting the same money twice.</strong> If you plan to use the payout to pay off the mortgage, do not also count the mortgage payment in your income replacement years. The DIME structure already avoids this if you follow it literally.</li>
+<li><strong class="text-on-surface">Ignoring existing savings.</strong> A family with $200,000 in savings and investments needs $200,000 less coverage. Subtract liquid assets from the total.</li>
+<li><strong class="text-on-surface">Setting the number once and forgetting it.</strong> Recalculate after every major life event: a new child, a new house, a pay rise, a divorce, or paying off the mortgage. A policy bought at 30 rarely fits at 40.</li>
+<li><strong class="text-on-surface">Buying whole life when term would do.</strong> DIME tells you how much coverage you need, not what type to buy. For most families, the cheapest way to cover a large DIME total is term life, which costs a fraction of whole life for the same death benefit. The comparison is laid out in our <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/term-vs-whole-life.html">term vs whole life guide</a>.</li>
+</ul>
+<h2 class="text-2xl font-bold text-on-surface mt-10 mb-4">What to do with your number</h2>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Once you have your DIME total, the next step is to get quotes for a term policy at that amount. Start with a 20-year term if your children are young, because it covers them until adulthood at the lowest cost. Get quotes from at least three carriers, because prices for the same person can vary by 30% or more between insurers. And apply while you are healthy: every year you wait, the price rises, and a new health issue can push you into a worse rate class or make you uninsurable.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Term life sales are growing at 8.2 to 8.8% a year through 2031 to 2035, US life insurance premiums hit records in 2025, and the first quarter of 2026 was up 8.3% year on year according to LIMRA. Millennials now make up 38% of new policy buyers, which means the generation buying the most coverage is also the one with the youngest children and the largest mortgages.</p>
+<p class="mb-4 leading-relaxed text-on-surface-variant">Finally, write the number down somewhere your family can find it, along with the policy details. A coverage amount nobody can find is no better than no coverage at all. Revisit the calculation once a year, ideally when you do your taxes or review your budget, and adjust the policy when the number moves by more than $100,000 in either direction.</p>
+    </div>
+  </article>
+
+  <!-- FAQ -->
+  <section class="max-w-3xl mx-auto px-4 sm:px-6 pb-10 reveal" aria-label="Frequently asked questions">
+    <h2 class="font-display font-semibold text-3xl tracking-tight mb-5">Frequently asked questions</h2>
+    <div class="space-y-3">
+      <div class="space-y-6"><div><h3 class="font-bold text-on-surface mb-1">How much life insurance do I need?</h3><p class="text-on-surface-variant leading-relaxed">Add up your debts (excluding the mortgage), ten years of your income, your remaining mortgage balance, and your children's education costs. That DIME total is your answer. For most families with a mortgage and young children, it lands between $500,000 and $1,500,000.</p></div><div><h3 class="font-bold text-on-surface mb-1">Is the 10x income rule enough?</h3><p class="text-on-surface-variant leading-relaxed">Often not. The 10x rule ignores your mortgage and your children's education, so it can leave a family hundreds of thousands short. Use DIME instead, and treat 10x income only as a rough sanity check.</p></div><div><h3 class="font-bold text-on-surface mb-1">Does DIME work if I am single?</h3><p class="text-on-surface-variant leading-relaxed">Yes, and your total will be much smaller. Add your debts plus $10,000-$15,000 for final expenses, plus anything you want to leave to family or charity. If nobody depends on your income, you may not need income replacement at all.</p></div><div><h3 class="font-bold text-on-surface mb-1">Should a stay-at-home parent have life insurance?</h3><p class="text-on-surface-variant leading-relaxed">Yes. Replacing a stay-at-home parent's childcare, cooking, cleaning, and transport with paid help typically costs $50,000-$70,000 a year. Multiply that by the years until the youngest child is independent, and add debts and the mortgage share.</p></div><div><h3 class="font-bold text-on-surface mb-1">How often should I recalculate my DIME number?</h3><p class="text-on-surface-variant leading-relaxed">After every major life event: a new child, buying a house, a significant pay rise, paying off the mortgage, or a divorce. At minimum, review it once a year alongside your budget.</p></div><div><h3 class="font-bold text-on-surface mb-1">Does DIME include funeral costs?</h3><p class="text-on-surface-variant leading-relaxed">Not in the four letters. Add $10,000-$15,000 for final expenses on top of your DIME total. The average funeral in the United States costs $7,000-$12,000.</p></div></div>
+    </div>
+  </section>
+
+  <!-- Calculator callout -->
+  <section class="max-w-3xl mx-auto px-4 sm:px-6 pb-12 reveal">
+    <div class="bg-teal-deep text-cream rounded-3xl px-6 py-8 sm:px-8 text-center shadow-card">
+      <p class="font-display font-semibold text-2xl sm:text-3xl leading-tight">Not sure what your number is?</p>
+      <p class="mt-2 text-cream/80 leading-relaxed max-w-xl mx-auto">Run the free DIME calculator on the homepage: debts, income, mortgage and education, in about 60 seconds. No email, no signup.</p>
+      <a href="https://khyberinsurance.github.io/havenlife/#calculator" class="mt-5 inline-flex items-center gap-2 bg-amber hover:bg-amber-soft text-ink font-semibold px-5 py-3 rounded-full transition-colors">Find your number
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Related articles -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-14 sm:pb-20 reveal" aria-label="Related guides">
+    <div class="flex items-end justify-between gap-3 mb-6">
+      <h2 class="font-display font-semibold tracking-tight text-3xl">Keep reading</h2>
+      <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="text-sm font-semibold text-teal hover:text-teal-deep transition-colors shrink-0">All guides &rarr;</a>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <a href="https://khyberinsurance.github.io/havenlife/blog/term-vs-whole-life.html" class="block bg-surface-container-low rounded-xl p-4 hover:shadow-md transition-shadow"><p class="font-bold text-on-surface mb-1">Term Life vs Whole Life: The Honest Cost Comparison</p><p class="text-sm text-on-surface-variant">Which policy type actually fits a large DIME total, and what each one costs.</p></a><a href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-cost-per-month.html" class="block bg-surface-container-low rounded-xl p-4 hover:shadow-md transition-shadow"><p class="font-bold text-on-surface mb-1">How Much Does Life Insurance Cost Per Month?</p><p class="text-sm text-on-surface-variant">What the coverage number you just calculated costs to buy, by age and health.</p></a><a href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-new-parents.html" class="block bg-surface-container-low rounded-xl p-4 hover:shadow-md transition-shadow"><p class="font-bold text-on-surface mb-1">Life Insurance for New Parents</p><p class="text-sm text-on-surface-variant">The first policy most families buy: how much, what type, and when to get it.</p></a>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-ink text-paper/75">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="lg:col-span-2">
+        <p class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-full bg-teal text-cream font-display font-semibold text-lg flex items-center justify-center leading-none" aria-hidden="true">H</span>
+          <span class="font-display font-semibold text-xl text-paper">HavenLife <span class="text-teal">Guide</span></span>
+        </p>
+        <p class="mt-4 text-sm leading-relaxed max-w-md">An independent editorial journal about life insurance: honest costs, careful coverage planning and plain-language guides for families, freelancers and new parents.</p>
+        <p class="mt-4 text-sm"><span class="text-amber font-semibold">Our promise:</span> no login, no signup, no sales calls — ever.</p>
+      </div>
+      <nav aria-label="Footer categories">
+        <p class="text-paper font-semibold text-sm uppercase tracking-wider mb-3">Categories</p>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Coverage Planning</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Policy Types</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Costs &amp; Underwriting</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Family Protection</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Work &amp; Income</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer popular guides">
+        <p class="text-paper font-semibold text-sm uppercase tracking-wider mb-3">Popular guides</p>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/how-much-life-insurance-dime.html" class="hover:text-paper transition-colors">How much life insurance do you need?</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/cheapest-1m-term-life-30s.html" class="hover:text-paper transition-colors">Cheapest $1M term life in your 30s</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-cost-per-month.html" class="hover:text-paper transition-colors">Life insurance cost per month</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/term-vs-whole-life.html" class="hover:text-paper transition-colors">Term vs whole life, honestly compared</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mt-10 pt-6 border-t border-paper/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs leading-relaxed">
+      <p>&copy; 2026 HavenLife Guide. All prices shown are examples from November 2026, not quotes.</p>
+      <p>Educational content only. Not financial advice.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Spacer so content clears the mobile tab bar -->
+<div class="h-16 md:hidden" aria-hidden="true"></div>
+
+<!-- ============ MOBILE BOTTOM TAB BAR ============ -->
+<nav class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-cream/95 backdrop-blur border-t border-line" aria-label="Mobile navigation" style="padding-bottom: env(safe-area-inset-bottom);">
+  <div class="grid grid-cols-4 h-16">
+    <a href="https://khyberinsurance.github.io/havenlife/" class="flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1v-9.5z"/></svg>
+      Home
+    </a>
+    <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="tab-active flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft" aria-current="page">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5v14zM4 19.5A2.5 2.5 0 006.5 22H20v-5"/></svg>
+      Guides
+    </a>
+    <a href="https://khyberinsurance.github.io/havenlife/#tools" class="flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path stroke-linecap="round" d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/></svg>
+      Tools
+    </a>
+    <a href="https://khyberinsurance.github.io/havenlife/#costs" class="flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M5 7l7-4 7 4M3 13l2-2 2 2 2-2 2 2M13 13l2-2 2 2 2-2 2 2"/></svg>
+      Compare
+    </a>
+  </div>
+</nav>
+
+<script>
+/* Reveal on scroll */
+var revealObserver = new IntersectionObserver(function (entries) {
+  entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(function (el) { revealObserver.observe(el); });
+
+/* Masthead shadow on scroll */
+var masthead = document.getElementById('masthead');
+window.addEventListener('scroll', function () {
+  masthead.style.boxShadow = window.scrollY > 8 ? '0 4px 20px -8px rgba(31,48,44,.25)' : 'none';
+}, { passive: true });
+
+/* FAQ accordions: keep only one open at a time */
+document.querySelectorAll('.faq-item').forEach(function (item) {
+  item.addEventListener('toggle', function () {
+    if (item.open) {
+      document.querySelectorAll('.faq-item').forEach(function (other) { if (other !== item) other.open = false; });
+    }
+  });
+});
+</script>
+</body>
+</html>
