@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Life Insurance Laddering: How Stacking Term Policies Can Save You Money</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230F766E%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2245%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2236%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%20text-anchor%3D%22middle%22%3EH%3C%2Ftext%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2214%22%20r%3D%226%22%20fill%3D%22%23F4A900%22%2F%3E%3C%2Fsvg%3E"/>
+<meta name="description" content="Stacking term policies of different lengths can cut your life insurance cost by 20 to 40 percent. See the ladder math and build your own."/>
+<link rel="canonical" href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-laddering-strategy.html"/>
+<meta property="og:image" content="https://khyberinsurance.github.io/havenlife/images/life-insurance-laddering-strategy-featured.jpg"/>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Life Insurance Laddering: How Stacking Term Policies Can Save You Money",
+  "description": "Stacking term policies of different lengths can cut your life insurance cost by 20 to 40 percent. See the ladder math and build your own.",
+  "author": {
+    "@type": "Organization",
+    "name": "HavenLife Guide"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "HavenLife Guide"
+  },
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://khyberinsurance.github.io/havenlife/blog/life-insurance-laddering-strategy.html"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        paper: '#FAF7F2',
+        cream: '#FFFDF8',
+        ink: '#20302C',
+        inksoft: '#5C6B66',
+        teal: { DEFAULT: '#0F766E', deep: '#0B5A54', soft: '#E3EFEB', pale: '#F0F7F4' },
+        amber: { DEFAULT: '#F4A900', soft: '#FDF3D7', deep: '#9A6B00' },
+        sage: { DEFAULT: '#7FA98C', soft: '#E9F0E7' },
+        line: '#E8E0D2'
+      },
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        body: ['Inter', 'system-ui', 'sans-serif']
+      },
+      boxShadow: {
+        card: '0 1px 3px rgba(31,48,44,.06), 0 10px 28px -14px rgba(31,48,44,.25)',
+        lift: '0 2px 6px rgba(31,48,44,.08), 0 18px 36px -14px rgba(31,48,44,.28)'
+      }
+    }
+  }
+};
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; }
+  ::selection { background: #F4A900; color: #20302C; }
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
+  }
+  a, button { -webkit-tap-highlight-color: transparent; }
+  .tab-active { color: #0F766E; }
+  .tab-active svg { stroke: #0F766E; }
+  /* Editorial article typography */
+  .article-body { font-size: 1.075rem; line-height: 1.85; color: #20302C; }
+  .article-body > p { margin: 0 0 1.4em; }
+  .article-body h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.75rem; line-height: 1.25; letter-spacing: -0.01em; margin: 1.8em 0 0.6em; color: #20302C; }
+  .article-body h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.35rem; line-height: 1.3; margin: 1.6em 0 0.5em; color: #20302C; }
+  .article-body h4 { font-weight: 700; font-size: 1.05rem; margin: 1.4em 0 0.4em; }
+  .article-body a { color: #0F766E; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+  .article-body a:hover { color: #0B5A54; }
+  .article-body ul, .article-body ol { margin: 0 0 1.4em; padding-left: 1.4em; }
+  .article-body li { margin-bottom: 0.5em; }
+  .article-body li::marker { color: #0F766E; font-weight: 700; }
+  .article-body strong { font-weight: 700; }
+  .article-body blockquote { border-left: 4px solid #F4A900; background: #FDF3D7; border-radius: 0 1rem 1rem 0; padding: 1rem 1.25rem; margin: 1.6em 0; font-family: 'Fraunces', Georgia, serif; font-size: 1.15rem; line-height: 1.6; }
+  .article-body blockquote p { margin: 0; }
+  .article-body table { width: 100%; border-collapse: collapse; margin: 1.6em 0; font-size: 0.95rem; display: block; overflow-x: auto; }
+  .article-body th { background: #E3EFEB; color: #0B5A54; text-align: left; font-weight: 700; padding: 0.7rem 0.9rem; white-space: nowrap; }
+  .article-body td { padding: 0.7rem 0.9rem; border-bottom: 1px solid #E8E0D2; vertical-align: top; }
+  .article-body tr:nth-child(even) td { background: #FFFDF8; }
+  .article-body figure { margin: 1.8em 0; }
+  .article-body figure img { border-radius: 1.25rem; width: 100%; height: auto; }
+  .article-body figcaption { font-size: 0.85rem; color: #5C6B66; text-align: center; margin-top: 0.6em; }
+  .article-body hr { border: none; border-top: 1px solid #E8E0D2; margin: 2.2em 0; }
+  .faq-item summary { cursor: pointer; font-weight: 600; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+</head>
+<body class="bg-paper font-body text-ink min-h-screen flex flex-col overflow-x-hidden">
+
+<!-- ============ MASTHEAD ============ -->
+<header id="masthead" class="sticky top-0 z-50 bg-paper/92 backdrop-blur border-b border-line transition-shadow duration-300">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="flex items-center justify-between h-16 gap-3">
+      <a href="https://khyberinsurance.github.io/havenlife/" class="flex items-center gap-2.5 shrink-0" aria-label="HavenLife Guide — home">
+        <span class="w-9 h-9 rounded-full bg-teal text-cream font-display font-semibold text-lg flex items-center justify-center leading-none" aria-hidden="true">H</span>
+        <span class="leading-none">
+          <span class="font-display font-semibold text-[1.35rem] tracking-tight block">HavenLife <span class="text-teal">Guide</span></span>
+          <span class="hidden sm:block text-[10px] font-semibold uppercase tracking-[0.14em] text-inksoft mt-0.5">Independent Life Insurance &amp; Advisory</span>
+        </span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-[15px] font-medium" aria-label="Main navigation">
+        <a href="https://khyberinsurance.github.io/havenlife/" class="text-inksoft hover:text-ink transition-colors">Home</a>
+        <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="text-teal font-semibold" aria-current="page">Guides</a>
+        <a href="https://khyberinsurance.github.io/havenlife/#tools" class="text-inksoft hover:text-ink transition-colors">Tools</a>
+        <a href="https://khyberinsurance.github.io/havenlife/#costs" class="text-inksoft hover:text-ink transition-colors">Compare</a>
+        <a href="https://khyberinsurance.github.io/havenlife/#stages" class="text-inksoft hover:text-ink transition-colors">Life Stages</a>
+      </nav>
+      <a href="https://khyberinsurance.github.io/havenlife/#calculator" class="shrink-0 inline-flex items-center gap-1.5 bg-amber hover:bg-amber-soft text-ink text-sm font-semibold px-3.5 py-2.5 rounded-full transition-colors">
+        Find your number
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="flex-1 w-full">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-4">
+    <!-- Breadcrumb -->
+    <nav class="text-sm text-inksoft mb-6" aria-label="Breadcrumb">
+      <a href="https://khyberinsurance.github.io/havenlife/" class="hover:text-teal transition-colors">Home</a>
+      <span class="mx-1.5" aria-hidden="true">/</span>
+      <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-teal transition-colors">Guides</a>
+      <span class="mx-1.5" aria-hidden="true">/</span>
+      <span class="text-ink font-medium">Coverage Planning</span>
+    </nav>
+
+    <!-- Article header -->
+    <p class="text-xs font-bold uppercase tracking-[0.16em] text-teal mb-3">Coverage Planning</p>
+    <h1 class="font-display font-semibold tracking-tight leading-[1.08] text-4xl sm:text-5xl">Life Insurance Laddering: How Stacking Term Policies Can Save You Money</h1>
+    <div class="mt-6 flex items-center gap-3 pb-6 border-b border-line">
+      <span class="w-10 h-10 rounded-full bg-sage-soft text-teal-deep font-display font-semibold flex items-center justify-center text-sm" aria-hidden="true">HG</span>
+      <div class="text-sm">
+        <p class="font-semibold">HavenLife Guide Editorial Team</p>
+        <p class="text-inksoft">December 5, 2026 &middot; 27 min read &middot; HavenLife Guide</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Article body -->
+  <article class="max-w-3xl mx-auto px-4 sm:px-6 pb-6">
+    <div class="article-body">
+      
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">Life insurance laddering means buying two or more term life policies with different lengths and stacking them together, so your total cover steps down as your debts and family obligations shrink. Instead of one large 30 year policy that stays at full size for three decades, you might hold a 30 year policy for the long tail, a 20 year policy for income replacement, and a 10 year policy for the mortgage years when your need is highest. The short policies expire as the obligations behind them disappear, and your monthly premium falls with them. Laddering buys the same protection in the early years for less money than one big policy.</p>
+<figure><img src="https://khyberinsurance.github.io/havenlife/images/life-insurance-laddering-strategy-featured.jpg" alt="A family in front of their house at golden hour with three steps rising in front of them" loading="lazy"/><figcaption>A ladder stacks term policies of different lengths so cover steps down as debts shrink. Photo: HavenLife Guide.</figcaption></figure>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">The saving is real: a healthy 35 year old man buying one 30 year, 1 million dollar term policy pays about 90 to 120 dollars a month, according to LifeQuotesWeb, updated September 23, 2026. The same man buying a ladder of three policies that add up to the same 1 million dollars of cover in the first ten years pays about 65 to 95 dollars a month, depending on the mix of rungs. That is a saving of roughly 20 to 30 dollars a month, or 240 to 360 dollars a year, with identical protection while the children are young and the mortgage is large. This guide explains how laddering works, how to match each rung to a real obligation, how to build a ladder step by step, and when the idea does not fit.</p>
+<div class="bg-primary-container/60 rounded-2xl p-5 md:p-6 mb-10"><p class="font-bold text-on-surface mb-2">Takeaways</p><ul class="list-disc pl-5 space-y-2 text-on-surface-variant leading-relaxed"><li>Laddering stacks two or more term policies of different lengths, so total cover steps down as obligations shrink.</li><li>A ladder can cut premiums by 20 to 40 percent against one large policy, according to LifeQuotesWeb, September 23, 2026.</li><li>Each rung should match a real obligation: the mortgage, income replacement, or the years until the children are independent.</li><li>Laddering fits when your needs predictably decline. It fits badly when needs stay level or grow.</li><li>If a rung expires and you still need the cover, renewing it at an older age costs much more.</li><li>Review the ladder once a year, and rebuild it after a refinance, a new child, or a job change.</li></ul></div>
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">What life insurance laddering is</h2>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">A ladder is a set of term policies that start at the same time and end at different times. The classic example, published by LifeQuotesWeb and updated November 30, 2026, is a 10 year policy for 250,000 dollars, a 20 year policy for 250,000 dollars, and a 30 year policy for 500,000 dollars. In the first ten years all three policies are in force, so the family has 1 million dollars of cover. When the 10 year policy expires, cover drops to 750,000 dollars for years 11 to 20. When the 20 year policy expires, cover drops to 500,000 dollars for years 21 to 30. The shape matches a normal family life: the mortgage is largest at the start, the children are youngest at the start, and both shrink as the years pass.</p>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">A term policy costs more per dollar of cover the longer it runs, because the insurer is on the hook for more years. A 10 year policy is cheap per dollar. A 30 year policy is expensive per dollar. When you buy one 30 year policy for the full amount, you pay the expensive 30 year rate on every dollar, including the dollars you only need for ten years. When you ladder, you pay the cheap 10 year rate on the dollars you only need for ten years, the middle 20 year rate on the dollars you need for twenty years, and the 30 year rate only on the dollars you need for the full thirty years. You stop paying for cover you no longer need.</p>
+<div class="overflow-x-auto"><table><thead><tr><th>Years</th><th>Policies in force</th><th>Total cover</th></tr></thead><tbody><tr><td>1 to 10</td><td>10 year 250,000 dollars, 20 year 250,000 dollars, 30 year 500,000 dollars</td><td>1,000,000 dollars</td></tr><tr><td>11 to 20</td><td>20 year 250,000 dollars, 30 year 500,000 dollars</td><td>750,000 dollars</td></tr><tr><td>21 to 30</td><td>30 year 500,000 dollars</td><td>500,000 dollars</td></tr></tbody></table></div>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">That classic example comes from LifeQuotesWeb, updated November 30, 2026. Your own ladder will look different, because your mortgage, your income, and your children are different. The principle stays the same: match each rung to a debt or a period of dependence that has a known end date, and let the cover fall away when the obligation does. If you have not yet worked out how much cover your family needs in total, start with our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/how-much-life-insurance-dime.html">how much life insurance you need, using the DIME method</a>, which adds up debts, income, mortgage and education before you split the total into rungs.</p>
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">The savings: what the numbers show</h2>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">The clearest cost comparison comes from LifeQuotesWeb, updated September 23, 2026, for a healthy 35 year old man. One 30 year policy for 1 million dollars costs about 90 to 120 dollars a month. A ladder of three policies that also gives 1 million dollars of cover in the first decade costs less in every mix the source tested. A ladder of a 30 year 500,000 dollar policy, a 20 year 300,000 dollar policy and a 10 year 200,000 dollar policy costs about 70 to 95 dollars a month. A ladder of a 30 year 400,000 dollar policy, a 20 year 300,000 dollar policy and a 10 year 300,000 dollar policy costs about 65 to 85 dollars a month. The saving is roughly 20 to 30 dollars a month, or 240 to 360 dollars a year, and the source puts the typical saving from laddering at 20 to 40 percent of premium. These are published example figures, not quotes, and rates vary by state, age, health, carrier and record.</p>
+<div class="overflow-x-auto"><table><thead><tr><th>Structure</th><th>Cover in years 1 to 10</th><th>Example monthly premium</th></tr></thead><tbody><tr><td>One 30 year policy, 1,000,000 dollars</td><td>1,000,000 dollars</td><td>90 to 120 dollars</td></tr><tr><td>Ladder: 30 year 500,000 dollars, 20 year 300,000 dollars, 10 year 200,000 dollars</td><td>1,000,000 dollars</td><td>70 to 95 dollars</td></tr><tr><td>Ladder: 30 year 400,000 dollars, 20 year 300,000 dollars, 10 year 300,000 dollars</td><td>1,000,000 dollars</td><td>65 to 85 dollars</td></tr></tbody></table></div>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">The saving grows over time, because the ladder keeps shedding cost while the single policy keeps charging the same premium every month for thirty years. A worked example from Triathlon Partners, published November 20, 2026 and citing the book Financial Fortress: Retirement Edition, follows a policyholder called Mama Starr. Her laddered premiums totalled 19,900 dollars over 20 years, against 28,500 dollars for one policy giving the same early cover. That is a difference of 8,600 dollars over twenty years, or about 430 dollars a year on average. The exact saving depends on age, health, and the mix of rungs, but the direction is consistent: the more of your need sits in the short term, the more laddering saves.</p>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">A second worked example, from IslamicWebs in 2026, shows a ladder for a family with a larger need. A 35 year old couple with a 400,000 dollar mortgage and 25 years left on it, plus two young children, has a peak need of about 1.75 million dollars, falling to about 1 million dollars in ten years as the children grow and savings build. Their ladder is a 1 million dollar 30 year base policy, a 500,000 dollar 20 year policy, and a 250,000 dollar 10 year policy. The rungs cost roughly 48 to 62 dollars a month for the base, 22 to 30 dollars a month for the 20 year rung, and 15 to 20 dollars a month for the 10 year rung, adding up to about 85 to 112 dollars a month for nearly 2 million dollars of peak protection. Buying that much cover as one 30 year policy would cost far more, because every dollar would be priced at the 30 year rate. The figures are published examples from IslamicWebs, 2026, not quotes, and rates vary by state, age, health, carrier and record.</p>
+<div class="overflow-x-auto"><table><thead><tr><th>Rung</th><th>Amount</th><th>Term</th><th>Example monthly cost</th></tr></thead><tbody><tr><td>Base rung</td><td>1,000,000 dollars</td><td>30 years</td><td>48 to 62 dollars</td></tr><tr><td>Middle rung</td><td>500,000 dollars</td><td>20 years</td><td>22 to 30 dollars</td></tr><tr><td>Short rung</td><td>250,000 dollars</td><td>10 years</td><td>15 to 20 dollars</td></tr><tr><td>Total peak cover</td><td>1,750,000 dollars</td><td>First 10 years</td><td>85 to 112 dollars a month</td></tr></tbody></table></div>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">The same research puts a healthy 30 year old's 1 million dollar 20 year term policy at about 35 to 50 dollars a month in 2026, while the same 1 million dollars in whole life costs about 800 to 1,200 dollars a month or more, roughly 10 to 15 times as much. A 1 million dollar policy bought at age 30 costs roughly half what it costs at age 45. Age is the biggest single driver of price, which is why replacing a rung later costs so much more. If you want the full comparison of term and permanent cover, our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/term-vs-whole-life.html">term vs whole life, honestly compared</a> sets out the trade in detail, and our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/cheapest-1m-term-life-30s.html">the cheapest 1 million dollar term life in your 30s</a> shows what a single large policy costs at the age when most ladders are built.</p>
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">How each rung maps to a real obligation</h2>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">Each rung needs an obligation behind it. A rung with no obligation behind it is just a policy you will keep paying for after the need has gone. The usual obligations are the mortgage, income replacement, and the cost of raising children to independence. Each one has its own shape, and each one points to a different rung length.</p>
+<h3 class="text-xl font-bold text-on-surface mt-8 mb-3">The mortgage rung</h3>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">The mortgage is the most natural rung, because it has a balance and an end date. If you owe 400,000 dollars with 25 years left, a 25 year policy for 400,000 dollars would match it exactly, but term policies are usually sold in 10, 20 and 30 year lengths, so most people round up to the next standard length. A 20 year policy leaves the last few years uncovered, which is a gap worth thinking about, while a 30 year policy covers the mortgage with a few years to spare. As the mortgage balance falls, the need falls with it, which is exactly the shape a ladder is built for. A refinance changes the picture, so a new mortgage term means the rung should be checked again. Our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/mortgage-life-insurance.html">mortgage life insurance</a> explains the mortgage question on its own, including when a decreasing term policy might suit better than a level one.</p>
+<h3 class="text-xl font-bold text-on-surface mt-8 mb-3">The income replacement rung</h3>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">Income replacement is usually the largest rung. The common rule is 10 to 15 years of income, though parents of very young children often plan for more. If you earn 80,000 dollars a year and want ten years of replacement, that rung is 800,000 dollars. Its length should run until your family no longer depends on your income, which is usually when the youngest child is independent and the household has savings and retirement accounts to fall back on. If that point is 20 years away, a 20 year rung fits. If it is 12 years away, you round up to a 20 year rung and accept a few years of extra cover, or you split the rung into a 10 year piece and a 20 year piece so the cover steps down in stages. The DIME method in our <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/how-much-life-insurance-dime.html">how much life insurance you need guide</a> is the best way to size this rung, because it works from your actual income and debts instead of a round number.</p>
+<h3 class="text-xl font-bold text-on-surface mt-8 mb-3">The children and education rung</h3>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">Children create a need that ends on a schedule. The cost of raising a child to age 18 is now estimated at about 303,418 dollars nationally, according to a LendingTree 2026 study cited in our research, and college adds more on top of that. A rung sized to cover the years until the youngest child is independent, plus an education fund, is a common shape. If your youngest is 5, you need about 13 years of cover for the child raising years, so a 20 year rung rounded up is the usual choice, or a 10 year rung paired with a longer one so the cover steps down when the child reaches adulthood. Our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/cost-of-raising-a-child-2026.html">the cost of raising a child in 2026</a> puts numbers on this obligation, and our guide for <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-new-parents.html">life insurance for new parents</a> covers the first policy most families buy, which is often the first rung of a ladder they build later.</p>
+<h3 class="text-xl font-bold text-on-surface mt-8 mb-3">The long base rung</h3>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">Most ladders also have a long base rung that runs the full 30 years. This rung covers the needs that do not shrink fast: final expenses, a surviving partner who may never return to full time work, and the income gap in the later years when savings are still building. It is usually the smallest rung in the early years relative to the total, but it is the one that is still there at the end. A common shape is a 30 year base of 250,000 to 500,000 dollars, with larger shorter rungs stacked on top of it for the mortgage and income years. The base rung is also the hardest to replace later, because by the time it expires you will be in your 60s and a new policy will be expensive, so size it for the need you expect to still have at 65.</p>
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">How to build a ladder, step by step</h2>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">Before you buy anything, work out the shape of the ladder on paper. The steps below take you from a total need to a set of rungs, and the calculator on this page turns your own numbers into a suggested shape. Work through the steps in order, because a rung sized before the total is known is guesswork.</p>
+<ol class="list-decimal pl-5 space-y-2 text-on-surface-variant leading-relaxed mb-5"><li><strong>Work out your total peak need.</strong> Add up debts, mortgage, income replacement for the years your family depends on you, and education costs. The DIME method does this in four lines, and our <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/how-much-life-insurance-dime.html">DIME guide</a> walks through it with a worked example.</li><li><strong>List each obligation with its end date.</strong> Write down the mortgage balance and the years left, the years until the youngest child is independent, and the years of income replacement your family needs. Each end date is a rung length.</li><li><strong>Assign an amount to each obligation.</strong> The mortgage rung is the mortgage balance. The income rung is annual income times the years of replacement. The education rung is the amount you want set aside for college. The base rung is the cover you want still in place at the end, for final expenses and a surviving partner.</li><li><strong>Round each term up to a standard length.</strong> Term policies usually come in 10, 20 and 30 year lengths. Round a 12 year need up to 20 years, or split it into a 10 year rung and a 20 year rung if you want the cover to step down in stages. Triathlon Partners, November 20, 2026, makes the same point: round term lengths up rather than down, so a rung never expires before the obligation behind it does.</li><li><strong>Price the ladder against one big policy.</strong> Get quotes for the ladder and for a single policy of the same peak amount and the longest term. Compare the monthly totals, and also compare the total cost over twenty years, because the ladder keeps getting cheaper as rungs expire. The calculator below gives an example comparison.</li><li><strong>Apply for all rungs at the same time.</strong> Applying together means one medical exam and one underwriting process if you use the same carrier, and it locks in your current age and health for every rung. Buying rungs years apart means the later rungs are priced at an older age.</li><li><strong>Consider using more than one carrier.</strong> One carrier may be cheapest for a 10 year policy and another cheapest for a 30 year policy. Shopping each rung separately can save more, but it means more applications and more paperwork, so weigh the saving against the effort.</li><li><strong>Write the ladder down and keep it with your policy documents.</strong> Record each policy, its amount, its expiry date, and the obligation it covers. Your family and your executor need to be able to see the shape of the ladder at a glance.</li></ol>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">Write the numbers down before you talk to an agent: the mortgage balance, the debts, and the savings that feed into the ladder math, and bring that sheet to the conversation. It makes the meeting shorter, because you arrive with your numbers already in one place. Our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-cost-per-month.html">life insurance cost per month</a> gives the going rates by age so you can sense check the quotes you are given.</p>
+
+<div class="bg-surface-container-low rounded-2xl p-5 md:p-6 my-8">
+<h3 class="text-lg font-bold text-on-surface mb-3">Life insurance ladder builder</h3>
+<p class="text-sm text-on-surface-variant mb-4">Enter your mortgage, your children, and your income to see a suggested ladder, with an example monthly total and a comparison against one single policy of the same peak cover. This is an illustration using December 2026 example rates, not a quote. Your actual rates will vary by age, health, carrier, state and record.</p>
+<div class="flex flex-col gap-3">
+<label class="text-sm font-semibold text-on-surface">Mortgage balance (dollars)
+<input id="lad-mort" type="number" min="0" max="2000000" step="1000" value="400000" class="mt-1 w-full border border-outline-variant rounded-lg px-3 py-2 bg-surface text-on-surface"/>
+</label>
+<label class="text-sm font-semibold text-on-surface">Years left on the mortgage
+<input id="lad-mort-yrs" type="number" min="0" max="30" value="25" class="mt-1 w-full border border-outline-variant rounded-lg px-3 py-2 bg-surface text-on-surface"/>
+</label>
+<label class="text-sm font-semibold text-on-surface">Years until your youngest child is independent
+<input id="lad-kid-yrs" type="number" min="0" max="30" value="18" class="mt-1 w-full border border-outline-variant rounded-lg px-3 py-2 bg-surface text-on-surface"/>
+</label>
+<label class="text-sm font-semibold text-on-surface">Annual income (dollars)
+<input id="lad-inc" type="number" min="0" max="1000000" step="1000" value="80000" class="mt-1 w-full border border-outline-variant rounded-lg px-3 py-2 bg-surface text-on-surface"/>
+</label>
+<label class="text-sm font-semibold text-on-surface">Years of income replacement you want
+<input id="lad-inc-yrs" type="number" min="0" max="30" value="10" class="mt-1 w-full border border-outline-variant rounded-lg px-3 py-2 bg-surface text-on-surface"/>
+</label>
+<button onclick="ladCalc()" class="bg-primary text-on-primary font-bold rounded-lg px-4 py-2.5 hover:opacity-90">Build my ladder</button>
+<p id="lad-out" class="text-base font-bold text-on-surface"></p>
+<p id="lad-detail" class="text-sm text-on-surface-variant"></p>
+<p id="lad-compare" class="text-sm text-on-surface-variant"></p>
+<p class="text-xs text-on-surface-variant">Illustration only. Example rates used here are 6 dollars per 100,000 dollars a month for a 10 year term, 10 dollars for a 20 year term, and 15 dollars for a 30 year term, for a healthy adult in December 2026. No carrier will quote on this information alone. Talk to an independent agent about your own case.</p>
+</div>
+</div>
+<script>
+function ladRoundTerm(y) {
+  if (y <= 10) { return 10; }
+  if (y <= 20) { return 20; }
+  return 30;
+}
+function ladRate(term) {
+  if (term === 10) { return 6; }
+  if (term === 20) { return 10; }
+  return 15;
+}
+function ladCalc() {
+  var mort = parseFloat(document.getElementById('lad-mort').value);
+  if (isNaN(mort) || mort < 0) { mort = 0; }
+  var mortYrs = parseInt(document.getElementById('lad-mort-yrs').value, 10);
+  if (isNaN(mortYrs) || mortYrs < 0) { mortYrs = 0; }
+  if (mortYrs > 30) { mortYrs = 30; }
+  var kidYrs = parseInt(document.getElementById('lad-kid-yrs').value, 10);
+  if (isNaN(kidYrs) || kidYrs < 0) { kidYrs = 0; }
+  if (kidYrs > 30) { kidYrs = 30; }
+  var inc = parseFloat(document.getElementById('lad-inc').value);
+  if (isNaN(inc) || inc < 0) { inc = 0; }
+  var incYrs = parseInt(document.getElementById('lad-inc-yrs').value, 10);
+  if (isNaN(incYrs) || incYrs < 0) { incYrs = 0; }
+  if (incYrs > 30) { incYrs = 30; }
+  var rungs = [];
+  if (mort > 0 && mortYrs > 0) {
+    var t1 = ladRoundTerm(mortYrs);
+    rungs.push({ name: 'Mortgage rung', amount: mort, term: t1 });
+  }
+  var incAmt = inc * incYrs;
+  if (incAmt > 0) {
+    var t2 = ladRoundTerm(Math.max(kidYrs, incYrs));
+    rungs.push({ name: 'Income replacement rung', amount: incAmt, term: t2 });
+  }
+  rungs.push({ name: 'Long base rung', amount: 250000, term: 30 });
+  var total = 0;
+  var peak = 0;
+  var lines = [];
+  for (var i = 0; i < rungs.length; i++) {
+    var r = rungs[i];
+    var m = Math.round((r.amount / 100000) * ladRate(r.term));
+    total += m;
+    peak += r.amount;
+    lines.push(r.name + ': $' + r.amount.toLocaleString() + ' for ' + r.term + ' years, about $' + m + ' a month.');
+  }
+  var single = Math.round((peak / 100000) * ladRate(30));
+  var saving = single - total;
+  var out = document.getElementById('lad-out');
+  var detail = document.getElementById('lad-detail');
+  var compare = document.getElementById('lad-compare');
+  out.textContent = 'Suggested ladder: $' + peak.toLocaleString() + ' of peak cover, about $' + total + ' a month in total.';
+  detail.textContent = lines.join(' ');
+  if (saving > 0) {
+    compare.textContent = 'One single 30 year policy for the same $' + peak.toLocaleString() + ' of cover would cost about $' + single + ' a month in this example, so the ladder saves about $' + saving + ' a month while all rungs are in force. Example only, based on December 2026 rates.';
+  } else {
+    compare.textContent = 'One single 30 year policy for the same $' + peak.toLocaleString() + ' of cover would cost about $' + single + ' a month in this example. Example only, based on December 2026 rates.';
+  }
+}
+</script>
+
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">When laddering fits, and when it does not</h2>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">A mortgage that amortises to zero, children who grow up and leave home, and savings that compound over twenty years are the three forces that make a ladder work. If you can draw a picture of your need in ten years and it is clearly smaller than your need today, a ladder is probably the cheapest way to cover the journey. It also fits when you are buying young, because the price gap between a 10 year policy and a 30 year policy is widest when you are in your 30s, and the saving compounds over the years the short rungs are in force. A healthy 30 year old buying 1 million dollars of 20 year term pays about 35 to 50 dollars a month in 2026, according to the research behind this guide, and that low base makes the ladder math work well.</p>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">It fits badly when needs stay level or grow. If you plan more children, the need does not step down, it steps up, and a ladder built for two children leaves the third unprotected. If you expect to carry debt into your 60s, perhaps a second mortgage or a business loan, the cover you need at 60 may be as large as the cover you need at 35, and a ladder that has shed two rungs by then will leave a gap. The hardest case is a dependent who needs lifelong care. A child with a disability, or a partner who cannot work, creates a need that does not end when the mortgage does, and a ladder that expires leaves the most vulnerable person in the family exposed. In that case a permanent policy, or a long single term policy with a conversion option, may be the better shape. Our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-new-parents.html">life insurance for new parents</a> covers the family planning questions that decide whether a ladder fits, and our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/term-vs-whole-life.html">term vs whole life</a> covers the permanent option for needs that never end.</p>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">Laddering also fits badly if you are the kind of person who will not keep track of it. A ladder is three policies, three premium dates, and three expiry dates. If a premium is missed and a policy lapses, the cover disappears, and reinstating it means new underwriting at an older age. If you prefer one policy, one payment, and one expiry date, the simplicity of a single policy may be worth the extra 20 to 30 dollars a month. There is no shame in paying for simplicity. The saving from laddering is real, but it is not large enough to justify a structure you will not maintain.</p>
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">The renewal risk: what happens if your needs do not decline</h2>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">Your needs may not fall the way you planned. Life changes: a refinance resets the mortgage clock, a child takes longer to become independent, a job loss eats into savings, or an illness keeps a partner out of work. In each case the rung that was due to expire is still needed, and replacing it means buying new cover at your current age and health. A 10 year rung bought at 35 for 15 to 20 dollars a month, at the rates in the IslamicWebs 2026 example, would cost far more if bought fresh at 45, because a 1 million dollar policy bought at 30 costs roughly half what it costs at 45, and the gap only widens with age. Health can change too, and a new condition can mean a higher table rating or a decline.</p>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">There are three ways to soften this risk. The first is to round term lengths up, not down, so a rung never expires before the obligation behind it does. If the mortgage has 22 years left, a 30 year rung is safer than a 20 year rung, even though it costs more. The second is to buy convertible term policies, which let you convert a rung to permanent cover without a new medical exam. Conversion is expensive, but it is a safety net that does not depend on your health at the time. The third is to keep a larger base rung than you think you need, so that even if the short rungs expire and cannot be replaced, the family still has meaningful cover. A base rung of 500,000 dollars instead of 250,000 dollars costs more each month, but it is the rung that is still there when the others are gone.</p>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">The renewal risk is also the reason to apply for all rungs at the same time, while you are young and healthy. Each rung you buy later is priced at an older age, and each new application is a new chance for underwriting to find something. Buying the whole ladder at once locks in one age and one health picture for every rung, and it means the only renewals you face are the ones you planned for. If you do need to replace a rung later, shop the market again rather than accepting the first renewal offer, because carriers price older applicants very differently, and the gap between the cheapest and the most expensive can be wide.</p>
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">Review the ladder once a year</h2>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">A ladder needs a yearly check. Triathlon Partners, November 20, 2026, advises re-running the worksheet yearly, because refinances and schooling changes shift the schedule, and the same is true of job changes, new children, and pay rises. A yearly review takes half an hour and follows a short checklist: check the mortgage balance and the years left, check the ages of the children and the years until the youngest is independent, check income and savings, and check the expiry date of each rung against the obligation it covers. If a rung is due to expire next year and the obligation behind it is still there, decide now whether to renew it, replace it, or convert it, rather than discovering the gap after it has expired.</p>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">The yearly review is also the moment to check whether your total need has changed. A pay rise means the income replacement rung should grow. A mortgage paid down faster than planned means the mortgage rung could shrink. A child finishing college means the education rung can come down. Small changes each year keep the policies matched to the family they protect, and stop the slow drift that leaves them out of step. Keep the ladder written down in one place, with each policy, its amount, its expiry date, and the obligation it covers, and bring that sheet to the yearly review. If you keep your household numbers in the Net Worth Tracker 2027 from <a class="text-primary font-semibold hover:underline" href="https://dastideals.42web.io/">Dasti Deals</a>, with code WELCOME10 for 10 percent off, the review is faster, because the mortgage, debts, and savings are already in one place.</p>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">One more yearly habit matters: check that every premium is being paid. A lapsed rung is a gap in the ladder, and a policy that lapses for non payment can be hard to reinstate, especially if your health has changed since you bought it. Set each premium to auto pay if you can, and check once a year that the payments are still going out. If money is tight, talk to the carrier before a premium is missed, because some carriers offer a grace period or a way to reduce the cover rather than lose the policy entirely. Our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-cost-per-month.html">life insurance cost per month</a> gives the going rates by age, so you can see whether a cheaper rung from another carrier would ease the monthly total without shrinking the cover.</p>
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">Laddering and whole life: a short note</h2>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">Term policies are cheap, come in standard lengths, and can be stacked, which is why ladders are built from them. Whole life does not ladder well, because it is priced as a permanent policy and costs 10 to 15 times as much per dollar of cover: about 800 to 1,200 dollars a month or more for 1 million dollars of cover for a healthy 30 year old, against about 35 to 50 dollars a month for a 20 year term policy, according to the 2026 research behind this guide. Buying two or three whole life policies would cost more than most families can afford, and the cash value they build grows too slowly to justify the extra premium in the early years. The usual shape is a term ladder for the years the family needs the most cover, plus a small whole life policy if you want cover that never expires for final expenses. That combination gives the family the large cheap cover when they need it and a small permanent policy that is still there at the end. Our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/term-vs-whole-life.html">term vs whole life, honestly compared</a> works through the numbers for both, and our guide to <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog/cheapest-1m-term-life-30s.html">the cheapest 1 million dollar term life in your 30s</a> shows what the term side of that combination costs.</p>
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">The bottom line</h2>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">Laddering is a practical way to buy the cover your family needs in the years they need it most, without paying for that level of cover for thirty years. A healthy 35 year old man can save roughly 20 to 30 dollars a month, or 240 to 360 dollars a year, by laddering three policies instead of buying one large 30 year policy, according to LifeQuotesWeb, September 23, 2026, and the saving grows as rungs expire. The same pattern holds at larger amounts: a family with a 400,000 dollar mortgage and two young children can hold nearly 2 million dollars of peak protection for about 85 to 112 dollars a month, according to IslamicWebs, 2026.</p>
+<p class="text-base leading-relaxed text-on-surface-variant mb-5">The method is simple, and it only works if you keep up with it. Size the total need first, tie each rung to a real obligation with a known end date, round term lengths up, apply for all rungs together, and review the ladder once a year. If your needs will predictably decline as the mortgage shrinks and the children grow up, a ladder is probably the cheapest honest way to cover the journey. If your needs will stay level or grow, a single long policy or a permanent policy is the safer choice. Run the ladder builder with your own mortgage, income, and children, then compare the result with the single policy figure it gives you. If the saving is worth the extra paperwork, talk to an independent agent, get quotes for the ladder and for the single policy side by side, and buy the shape that fits your family. Browse the full set of guides on the <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/blog.html">HavenLife Guide blog index</a> for the rest of the picture, from how much cover to buy to how riders work, or start on the <a class="text-primary font-semibold hover:underline" href="https://khyberinsurance.github.io/havenlife/">HavenLife Guide homepage</a>.</p>
+
+    </div>
+  </article>
+
+  <!-- FAQ -->
+  <section class="max-w-3xl mx-auto px-4 sm:px-6 pb-10 reveal" aria-label="Frequently asked questions">
+    <h2 class="font-display font-semibold text-3xl tracking-tight mb-5">Frequently asked questions</h2>
+    <div class="space-y-3">
+      
+<div class="mb-6"><h3 class="text-lg font-bold text-on-surface mb-1">What is life insurance laddering?</h3><p class="text-base leading-relaxed text-on-surface">Laddering means buying two or more term life policies with different lengths and stacking them, so total cover steps down as your obligations shrink. A typical ladder is a 10 year, a 20 year and a 30 year policy running together. In the first ten years all three are in force, then the 10 year policy expires and cover drops, then the 20 year policy expires and cover drops again. The shape matches a family whose mortgage is shrinking and whose children are growing up.</p></div>
+<div class="mb-6"><h3 class="text-lg font-bold text-on-surface mb-1">How much does laddering save?</h3><p class="text-base leading-relaxed text-on-surface">For a healthy 35 year old man, LifeQuotesWeb, updated September 23, 2026, puts one 30 year 1 million dollar policy at about 90 to 120 dollars a month, against about 65 to 95 dollars a month for a ladder giving the same 1 million dollars of cover in the first decade. That is roughly 20 to 30 dollars a month, or 240 to 360 dollars a year, and the source puts the typical saving at 20 to 40 percent. A worked example from Triathlon Partners, November 20, 2026, shows laddered premiums of 19,900 dollars over 20 years against 28,500 dollars for one policy. These are published examples, not quotes, and rates vary by state, age, health, carrier and record.</p></div>
+<div class="mb-6"><h3 class="text-lg font-bold text-on-surface mb-1">How many rungs should a ladder have?</h3><p class="text-base leading-relaxed text-on-surface">Two or three rungs suit most families. Three is the common shape: a short rung for the mortgage or the early child raising years, a middle rung for income replacement, and a long base rung for final expenses and the later years. More rungs give a smoother step down, but each extra policy adds an application, a premium payment, and a document to track. Four or five rungs are rarely worth the extra administration unless the obligations behind them are very different in size and timing.</p></div>
+<div class="mb-6"><h3 class="text-lg font-bold text-on-surface mb-1">When does laddering not make sense?</h3><p class="text-base leading-relaxed text-on-surface">Laddering fits badly when your needs stay level or grow. If you plan more children, expect to carry debt into your 60s, or support a dependent who needs lifelong care, the cover you need in twenty years may be as large as the cover you need today, and a ladder that steps down will leave a gap. It also fits badly if you want cover that never expires, in which case a permanent policy or a longer single term policy may suit better. The test is simple: if you cannot see your needs falling over the next twenty years, do not build a ladder that assumes they will.</p></div>
+<div class="mb-6"><h3 class="text-lg font-bold text-on-surface mb-1">What happens when a rung expires and I still need the cover?</h3><p class="text-base leading-relaxed text-on-surface">You have three options, and none of them is as cheap as the rung you lost. You can renew the policy if it has a renewal option, but the new premium is priced at your current age and health, so it will be much higher. You can buy a new policy, which also means new underwriting at your current age and health. Or you can convert a convertible term policy to permanent cover without a new medical exam, which is expensive per dollar but avoids underwriting. Size each rung for the real end date of the obligation behind it, and round term lengths up rather than down.</p></div>
+<div class="mb-6"><h3 class="text-lg font-bold text-on-surface mb-1">Should all the rungs be with the same insurer?</h3><p class="text-base leading-relaxed text-on-surface">Not necessarily. Using one carrier means one application, one medical exam, and one company to deal with at claim time, which is simpler. Using different carriers lets you pick the cheapest policy for each rung length, because carriers price term lengths differently, and the saving can be worth the extra paperwork. If you split carriers, keep a single list of every policy, its amount, its expiry date, and the carrier, so your family can find them all. Either way, compare quotes for the ladder as a whole.</p></div>
+
+    </div>
+  </section>
+
+  <!-- Calculator callout -->
+  <section class="max-w-3xl mx-auto px-4 sm:px-6 pb-12 reveal">
+    <div class="bg-teal-deep text-cream rounded-3xl px-6 py-8 sm:px-8 text-center shadow-card">
+      <p class="font-display font-semibold text-2xl sm:text-3xl leading-tight">Not sure what your number is?</p>
+      <p class="mt-2 text-cream/80 leading-relaxed max-w-xl mx-auto">Run the free DIME calculator on the homepage: debts, income, mortgage and education, in about 60 seconds. No email, no signup.</p>
+      <a href="https://khyberinsurance.github.io/havenlife/#calculator" class="mt-5 inline-flex items-center gap-2 bg-amber hover:bg-amber-soft text-ink font-semibold px-5 py-3 rounded-full transition-colors">Find your number
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Related articles -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-14 sm:pb-20 reveal" aria-label="Related guides">
+    <div class="flex items-end justify-between gap-3 mb-6">
+      <h2 class="font-display font-semibold tracking-tight text-3xl">Keep reading</h2>
+      <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="text-sm font-semibold text-teal hover:text-teal-deep transition-colors shrink-0">All guides &rarr;</a>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <a href="https://khyberinsurance.github.io/havenlife/blog/how-much-life-insurance-dime.html" class="block bg-surface-container-low rounded-2xl p-5 hover:shadow-md transition-shadow"><p class="font-bold text-on-surface mb-1">How Much Life Insurance Do You Need? The DIME Method</p><p class="text-sm text-on-surface-variant">Work out your total need before you split it into rungs.</p></a>
+<a href="https://khyberinsurance.github.io/havenlife/blog/term-vs-whole-life.html" class="block bg-surface-container-low rounded-2xl p-5 hover:shadow-md transition-shadow"><p class="font-bold text-on-surface mb-1">Term vs Whole Life, Honestly Compared</p><p class="text-sm text-on-surface-variant">Why ladders are built from term policies, and what whole life costs.</p></a>
+<a href="https://khyberinsurance.github.io/havenlife/blog/mortgage-life-insurance.html" class="block bg-surface-container-low rounded-2xl p-5 hover:shadow-md transition-shadow"><p class="font-bold text-on-surface mb-1">Mortgage Life Insurance: What It Covers and What It Costs</p><p class="text-sm text-on-surface-variant">The mortgage rung, explained on its own.</p></a>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-ink text-paper/75">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="lg:col-span-2">
+        <p class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-full bg-teal text-cream font-display font-semibold text-lg flex items-center justify-center leading-none" aria-hidden="true">H</span>
+          <span class="font-display font-semibold text-xl text-paper">HavenLife <span class="text-teal">Guide</span></span>
+        </p>
+        <p class="mt-4 text-sm leading-relaxed max-w-md">An independent editorial journal about life insurance: honest costs, careful coverage planning and plain-language guides for families, freelancers and new parents. We publish research.</p>
+        <p class="mt-4 text-sm"><span class="text-amber font-semibold">Our promise:</span> no login, no signup, no sales calls — ever.</p>
+      </div>
+      <nav aria-label="Footer categories">
+        <p class="text-paper font-semibold text-sm uppercase tracking-wider mb-3">Categories</p>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Coverage Planning</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Policy Types</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Costs &amp; Underwriting</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Family Protection</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Work &amp; Income</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer popular guides">
+        <p class="text-paper font-semibold text-sm uppercase tracking-wider mb-3">Popular guides</p>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/how-much-life-insurance-dime.html" class="hover:text-paper transition-colors">How much life insurance do you need?</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/cheapest-1m-term-life-30s.html" class="hover:text-paper transition-colors">Cheapest $1M term life in your 30s</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-cost-per-month.html" class="hover:text-paper transition-colors">Life insurance cost per month</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/term-vs-whole-life.html" class="hover:text-paper transition-colors">Term vs whole life, honestly compared</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mt-10 pt-6 border-t border-paper/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs leading-relaxed">
+      <p>&copy; 2026 HavenLife Guide. All prices shown are examples from November 2026, not quotes.</p>
+      <p>Educational content only. It is not financial advice.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Spacer so content clears the mobile tab bar -->
+<div class="h-16 md:hidden" aria-hidden="true"></div>
+
+<!-- ============ MOBILE BOTTOM TAB BAR ============ -->
+<nav class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-cream/95 backdrop-blur border-t border-line" aria-label="Mobile navigation" style="padding-bottom: env(safe-area-inset-bottom);">
+  <div class="grid grid-cols-4 h-16">
+    <a href="https://khyberinsurance.github.io/havenlife/" class="flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1v-9.5z"/></svg>
+      Home
+    </a>
+    <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="tab-active flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft" aria-current="page">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5v14zM4 19.5A2.5 2.5 0 006.5 22H20v-5"/></svg>
+      Guides
+    </a>
+    <a href="https://khyberinsurance.github.io/havenlife/#tools" class="flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path stroke-linecap="round" d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/></svg>
+      Tools
+    </a>
+    <a href="https://khyberinsurance.github.io/havenlife/#costs" class="flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M5 7l7-4 7 4M3 13l2-2 2 2 2-2 2 2M13 13l2-2 2 2 2-2 2 2"/></svg>
+      Compare
+    </a>
+  </div>
+</nav>
+
+<script>
+/* Reveal on scroll */
+var revealObserver = new IntersectionObserver(function (entries) {
+  entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(function (el) { revealObserver.observe(el); });
+
+/* Masthead shadow on scroll */
+var masthead = document.getElementById('masthead');
+window.addEventListener('scroll', function () {
+  masthead.style.boxShadow = window.scrollY > 8 ? '0 4px 20px -8px rgba(31,48,44,.25)' : 'none';
+}, { passive: true });
+
+/* FAQ accordions: keep only one open at a time */
+document.querySelectorAll('.faq-item').forEach(function (item) {
+  item.addEventListener('toggle', function () {
+    if (item.open) {
+      document.querySelectorAll('.faq-item').forEach(function (other) { if (other !== item) other.open = false; });
+    }
+  });
+});
+</script>
+</body>
+</html>
