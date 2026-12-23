@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Indexed Universal Life (IUL) Explained: Caps, Floors and the Fee Drag</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230F766E%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2245%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2236%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%20text-anchor%3D%22middle%22%3EH%3C%2Ftext%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2214%22%20r%3D%226%22%20fill%3D%22%23F4A900%22%2F%3E%3C%2Fsvg%3E"/>
+<meta name="description" content="How indexed universal life credits interest: caps near 9 to 12 percent, a 0 percent floor, participation rates, and the fees that still apply in flat years. December 2026 examples."/>
+<link rel="canonical" href="https://khyberinsurance.github.io/havenlife/blog/indexed-universal-life-insurance-explained.html"/>
+<meta property="og:image" content="https://khyberinsurance.github.io/havenlife/images/indexed-universal-life-insurance-explained-featured.jpg"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Indexed Universal Life (IUL) Explained: Caps, Floors and the Fee Drag",
+  "description": "How indexed universal life credits interest: caps near 9 to 12 percent, a 0 percent floor, participation rates, and the fees that still apply in flat years. December 2026 examples.",
+  "author": {
+    "@type": "Organization",
+    "name": "HavenLife Guide"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "HavenLife Guide"
+  },
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "mainEntityOfPage": "https://khyberinsurance.github.io/havenlife/blog/indexed-universal-life-insurance-explained.html",
+  "image": "https://khyberinsurance.github.io/havenlife/images/indexed-universal-life-insurance-explained-featured.jpg"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        paper: '#FAF7F2',
+        cream: '#FFFDF8',
+        ink: '#20302C',
+        inksoft: '#5C6B66',
+        teal: { DEFAULT: '#0F766E', deep: '#0B5A54', soft: '#E3EFEB', pale: '#F0F7F4' },
+        amber: { DEFAULT: '#F4A900', soft: '#FDF3D7', deep: '#9A6B00' },
+        sage: { DEFAULT: '#7FA98C', soft: '#E9F0E7' },
+        line: '#E8E0D2'
+      },
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        body: ['Inter', 'system-ui', 'sans-serif']
+      },
+      boxShadow: {
+        card: '0 1px 3px rgba(31,48,44,.06), 0 10px 28px -14px rgba(31,48,44,.25)',
+        lift: '0 2px 6px rgba(31,48,44,.08), 0 18px 36px -14px rgba(31,48,44,.28)'
+      }
+    }
+  }
+};
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; }
+  ::selection { background: #F4A900; color: #20302C; }
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
+  }
+  a, button { -webkit-tap-highlight-color: transparent; }
+  .tab-active { color: #0F766E; }
+  .tab-active svg { stroke: #0F766E; }
+  /* Editorial article typography */
+  .article-body { font-size: 1.075rem; line-height: 1.85; color: #20302C; }
+  .article-body > p { margin: 0 0 1.4em; }
+  .article-body h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.75rem; line-height: 1.25; letter-spacing: -0.01em; margin: 1.8em 0 0.6em; color: #20302C; }
+  .article-body h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.35rem; line-height: 1.3; margin: 1.6em 0 0.5em; color: #20302C; }
+  .article-body h4 { font-weight: 700; font-size: 1.05rem; margin: 1.4em 0 0.4em; }
+  .article-body a { color: #0F766E; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+  .article-body a:hover { color: #0B5A54; }
+  .article-body ul, .article-body ol { margin: 0 0 1.4em; padding-left: 1.4em; }
+  .article-body li { margin-bottom: 0.5em; }
+  .article-body li::marker { color: #0F766E; font-weight: 700; }
+  .article-body strong { font-weight: 700; }
+  .article-body blockquote { border-left: 4px solid #F4A900; background: #FDF3D7; border-radius: 0 1rem 1rem 0; padding: 1rem 1.25rem; margin: 1.6em 0; font-family: 'Fraunces', Georgia, serif; font-size: 1.15rem; line-height: 1.6; }
+  .article-body blockquote p { margin: 0; }
+  .article-body table { width: 100%; border-collapse: collapse; margin: 1.6em 0; font-size: 0.95rem; display: block; overflow-x: auto; }
+  .article-body th { background: #E3EFEB; color: #0B5A54; text-align: left; font-weight: 700; padding: 0.7rem 0.9rem; white-space: nowrap; }
+  .article-body td { padding: 0.7rem 0.9rem; border-bottom: 1px solid #E8E0D2; vertical-align: top; }
+  .article-body tr:nth-child(even) td { background: #FFFDF8; }
+  .article-body figure { margin: 1.8em 0; }
+  .article-body figure img { border-radius: 1.25rem; width: 100%; height: auto; }
+  .article-body figcaption { font-size: 0.85rem; color: #5C6B66; text-align: center; margin-top: 0.6em; }
+  .article-body hr { border: none; border-top: 1px solid #E8E0D2; margin: 2.2em 0; }
+  .faq-item summary { cursor: pointer; font-weight: 600; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+</head>
+<body class="bg-paper font-body text-ink min-h-screen flex flex-col overflow-x-hidden">
+
+<!-- ============ MASTHEAD ============ -->
+<header id="masthead" class="sticky top-0 z-50 bg-paper/92 backdrop-blur border-b border-line transition-shadow duration-300">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="flex items-center justify-between h-16 gap-3">
+      <a href="https://khyberinsurance.github.io/havenlife/" class="flex items-center gap-2.5 shrink-0" aria-label="HavenLife Guide — home">
+        <span class="w-9 h-9 rounded-full bg-teal text-cream font-display font-semibold text-lg flex items-center justify-center leading-none" aria-hidden="true">H</span>
+        <span class="leading-none">
+          <span class="font-display font-semibold text-[1.35rem] tracking-tight block">HavenLife <span class="text-teal">Guide</span></span>
+          <span class="hidden sm:block text-[10px] font-semibold uppercase tracking-[0.14em] text-inksoft mt-0.5">Independent Life Insurance &amp; Advisory</span>
+        </span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-[15px] font-medium" aria-label="Main navigation">
+        <a href="https://khyberinsurance.github.io/havenlife/" class="text-inksoft hover:text-ink transition-colors">Home</a>
+        <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="text-teal font-semibold" aria-current="page">Guides</a>
+        <a href="https://khyberinsurance.github.io/havenlife/#tools" class="text-inksoft hover:text-ink transition-colors">Tools</a>
+        <a href="https://khyberinsurance.github.io/havenlife/#costs" class="text-inksoft hover:text-ink transition-colors">Compare</a>
+        <a href="https://khyberinsurance.github.io/havenlife/#stages" class="text-inksoft hover:text-ink transition-colors">Life Stages</a>
+      </nav>
+      <a href="https://khyberinsurance.github.io/havenlife/#calculator" class="shrink-0 inline-flex items-center gap-1.5 bg-amber hover:bg-amber-soft text-ink text-sm font-semibold px-3.5 py-2.5 rounded-full transition-colors">
+        Find your number
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="flex-1 w-full">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-4">
+    <!-- Breadcrumb -->
+    <nav class="text-sm text-inksoft mb-6" aria-label="Breadcrumb">
+      <a href="https://khyberinsurance.github.io/havenlife/" class="hover:text-teal transition-colors">Home</a>
+      <span class="mx-1.5" aria-hidden="true">/</span>
+      <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-teal transition-colors">Guides</a>
+      <span class="mx-1.5" aria-hidden="true">/</span>
+      <span class="text-ink font-medium">Policy Types</span>
+    </nav>
+
+    <!-- Article header -->
+    <p class="text-xs font-bold uppercase tracking-[0.16em] text-teal mb-3">Policy Types</p>
+    <h1 class="font-display font-semibold tracking-tight leading-[1.08] text-4xl sm:text-5xl">Indexed Universal Life (IUL) Explained: Caps, Floors and the Fee Drag</h1>
+    <div class="mt-6 flex items-center gap-3 pb-6 border-b border-line">
+      <span class="w-10 h-10 rounded-full bg-sage-soft text-teal-deep font-display font-semibold flex items-center justify-center text-sm" aria-hidden="true">HG</span>
+      <div class="text-sm">
+        <p class="font-semibold">HavenLife Guide Editorial Team</p>
+        <p class="text-inksoft">December 23, 2026 &middot; 13 min read &middot; HavenLife Guide</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Article body -->
+  <article class="max-w-3xl mx-auto px-4 sm:px-6 pb-6">
+    <div class="article-body">
+      
+<p>Indexed universal life, usually shortened to IUL, is permanent life insurance with a cash value account that earns interest linked to a stock market index. The credit follows a formula. Take the index return for the year, multiply it by the participation rate, then apply a floor at the bottom and a cap at the top. In symbols, credited rate equals min(cap, max(floor, index return times participation rate)). Most policies use the S&amp;P 500 on an annual point to point basis, which compares the index value at the start of the segment year with the value at the end.</p>
+<figure><img src="https://khyberinsurance.github.io/havenlife/images/indexed-universal-life-insurance-explained-featured.jpg" alt="Indexed universal life explained, with a cap above and a floor below the credited interest rate"/><figcaption>An IUL credit sits between a floor and a cap. Fees come out of the cash value either way.</figcaption></figure>
+<p>Two points cause most of the confusion around this product. First, your money does not sit in the index. You own an insurance contract, and the insurer credits interest based on index movement. IUL is not a security, and state insurance departments regulate it as insurance. Second, the floor protects the interest credit. It does not protect the cash value balance, because policy charges keep coming out in flat years and down years alike. A year with a 0 percent credit can still end with a smaller cash value than it started with.</p>
+<p>This guide walks through each part of the formula with December 2026 example figures, shows what a policy costs next to term cover, and explains where illustrations can mislead. If you want the broader picture first, our guide to <a href="https://khyberinsurance.github.io/havenlife/blog/universal-life-insurance-cost-worth-it.html">universal life insurance costs</a> covers the parent product family, and <a href="https://khyberinsurance.github.io/havenlife/blog/term-vs-whole-life.html">term vs whole life</a> sets out the simpler permanent option.</p>
+
+<h2>How the crediting formula works</h2>
+<p>Each premium payment, after any premium load the contract deducts, goes into the cash value. You choose how to allocate that value among the accounts the insurer offers. A typical menu includes a fixed account that pays a declared interest rate, plus one or more indexed accounts tied to an index. Money in an indexed account usually stays there for a segment period, often one year, and the credit lands at the end of that period based on how the index moved.</p>
+<p>Dividends paid by the companies in the index do not count. The formula uses index price movement only, which is one reason an IUL credit trails what a direct index investor would have earned in a strong year, even before the cap applies. In a weak year the floor does the opposite work and keeps the credit at or above the floor level.</p>
+
+<h3>The cap</h3>
+<p>The cap is the highest credit the account can pay for the segment, whatever the index does. If the index rises 18 percent and your cap is 10 percent, you get credited 10 percent at 100 percent participation. Caps in 2026 run roughly 9 to 12 percent on accumulation focused products. A 2026 survey put the median cap at about 10.25 percent for accumulation designs and about 9.25 percent for protection focused designs, with protection caps ranging from about 6.95 to 10.50 percent. Treat those as market examples from December 2026, not as a quote for any specific policy.</p>
+<p>The cap you see at purchase is the current cap. The contract also states a guaranteed minimum cap, and the insurer can lower the current cap toward that minimum over time. In one published case the guaranteed minimum cap was as low as 0.25 percent. That gap matters. A policy illustrated at a 10 percent cap for thirty years is being shown at a rate the insurer has not promised to keep. Before you buy, ask for the guaranteed minimum cap in writing and ask how often the company has changed caps on policies already in force.</p>
+
+<h3>The floor</h3>
+<p>The floor is the lowest credit for the segment, usually 0 percent. If the index falls 12 percent, the credit is 0 percent instead of a negative number. Sales material often presents this as downside protection, and for the credit itself that description is fair. The limit is that the floor says nothing about charges. Cost of insurance, administrative fees, premium loads and rider charges still deduct from the cash value during that same year. We come back to this below, because it is where the fee drag shows up.</p>
+
+<h3>The participation rate</h3>
+<p>The participation rate is the share of the index movement that counts before the cap and floor apply. On capped accounts it is usually 100 percent, so the full index return enters the formula. Some accounts offer a higher participation rate with a lower cap, or no cap with a lower participation rate. Either way, the same trade sits underneath: the insurer funds the floor by giving up some of the upside. A higher participation rate sounds generous until you check the cap that comes with it.</p>
+<p>Like the cap, the participation rate can change. The contract sets a guaranteed minimum, and the insurer can move the current rate down toward it. When you compare two policies, compare the guaranteed minimums alongside the current values. The current values tell you how the policy starts. The minimums tell you the worst terms the contract allows.</p>
+
+<h2>December 2026 example: caps, floors and participation</h2>
+<p>The table below uses example settings in line with the 2026 ranges above. It shows the credit for four index outcomes. Every figure is an example for December 2026. Your contract will have its own cap, floor and participation rate, and rates vary by carrier, state, age, health and policy design.</p>
+<table>
+<thead><tr><th>Example account</th><th>Cap</th><th>Floor</th><th>Participation</th><th>Index +18%</th><th>Index +6%</th><th>Index 0%</th><th>Index -12%</th></tr></thead>
+<tbody>
+<tr><td>Accumulation style</td><td>10.25%</td><td>0%</td><td>100%</td><td>10.25%</td><td>6%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Protection style</td><td>9.25%</td><td>0%</td><td>100%</td><td>9.25%</td><td>6%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Lower cap example</td><td>6.95%</td><td>0%</td><td>100%</td><td>6.95%</td><td>6%</td><td>0%</td><td>0%</td></tr>
+</tbody>
+</table>
+<p>Read the last two columns with care. A 0 percent credit in a flat year and a 0 percent credit in a down year look the same in the table. Your cash value statement will show something else, because charges came out during both years. The credit is only one side of the account.</p>
+
+<h2>Try it: IUL crediting and fee drag simulator</h2>
+<p>Enter an index return and the account settings, then add an assumed annual charge to see what happens to a cash value balance. The charge field is a single example number standing in for cost of insurance and other policy fees. Real charges depend on your age, health class, face amount and contract, and cost of insurance rises as you get older. Use the tool to understand the mechanics. It cannot predict a real policy.</p>
+<div style="background:#F0F7F4;border:1px solid #E8E0D2;border-radius:1rem;padding:1.25rem;margin:1.6em 0;">
+<p style="font-weight:700;margin:0 0 1rem;">Crediting simulator (example figures only)</p>
+<label style="display:block;margin-bottom:.8rem;">Index return for the year (%)<br/><input id="iul-index" type="number" step="0.1" value="18" style="width:100%;padding:.6rem;border:1px solid #E8E0D2;border-radius:.6rem;"/></label>
+<label style="display:block;margin-bottom:.8rem;">Cap (%)<br/><input id="iul-cap" type="number" step="0.05" value="10.25" style="width:100%;padding:.6rem;border:1px solid #E8E0D2;border-radius:.6rem;"/></label>
+<label style="display:block;margin-bottom:.8rem;">Participation rate (%)<br/><input id="iul-part" type="number" step="1" value="100" style="width:100%;padding:.6rem;border:1px solid #E8E0D2;border-radius:.6rem;"/></label>
+<label style="display:block;margin-bottom:.8rem;">Floor (%)<br/><input id="iul-floor" type="number" step="0.1" value="0" style="width:100%;padding:.6rem;border:1px solid #E8E0D2;border-radius:.6rem;"/></label>
+<label style="display:block;margin-bottom:.8rem;">Starting cash value ($)<br/><input id="iul-cv" type="number" step="100" value="20000" style="width:100%;padding:.6rem;border:1px solid #E8E0D2;border-radius:.6rem;"/></label>
+<label style="display:block;margin-bottom:1rem;">Assumed annual policy charges ($, example)<br/><input id="iul-fees" type="number" step="10" value="900" style="width:100%;padding:.6rem;border:1px solid #E8E0D2;border-radius:.6rem;"/></label>
+<button id="iul-run" type="button" style="background:#0F766E;color:#FFFDF8;font-weight:700;padding:.7rem 1.4rem;border:none;border-radius:999px;cursor:pointer;">Calculate</button>
+<p id="iul-out" style="margin:1rem 0 0;line-height:1.7;" aria-live="polite"></p>
+</div>
+<script>
+(function () {
+  function fmt(n) { return n.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }); }
+  function run() {
+    var idx = parseFloat(document.getElementById('iul-index').value) || 0;
+    var cap = parseFloat(document.getElementById('iul-cap').value) || 0;
+    var part = parseFloat(document.getElementById('iul-part').value) || 0;
+    var floor = parseFloat(document.getElementById('iul-floor').value) || 0;
+    var cv = parseFloat(document.getElementById('iul-cv').value) || 0;
+    var fees = parseFloat(document.getElementById('iul-fees').value) || 0;
+    var raw = idx * part / 100;
+    var credited = Math.min(cap, Math.max(floor, raw));
+    var interest = cv * credited / 100;
+    var ending = cv + interest - fees;
+    var zeroEnding = cv - fees;
+    var msg = 'Credited rate: ' + credited.toFixed(2) + '%. Interest credited: ' + fmt(interest) + '. ';
+    msg += 'After the assumed ' + fmt(fees) + ' in charges, cash value ends at ' + fmt(ending) + '. ';
+    msg += 'In a 0% credit year with the same assumed charges, the same ' + fmt(cv) + ' would end at ' + fmt(zeroEnding) + ', a fall of ' + fmt(fees) + ' even though the floor held.';
+    document.getElementById('iul-out').textContent = msg;
+  }
+  document.getElementById('iul-run').addEventListener('click', run);
+  run();
+})();
+</script>
+<p>Try a few combinations. Set the index return to 18 percent and watch the cap trim the credit. Then set it to minus 12 percent and compare the ending balance with the starting one. The second case is the one sales presentations spend the least time on, and it is the case that decides whether an underfunded policy survives a rough decade.</p>
+
+<h2>The fee drag, in plain terms</h2>
+<p>Four kinds of charges typically come out of an IUL cash value. Cost of insurance is the big one, and it is priced on your age and health class, so it rises every year as you get older. Premium loads take a percentage of each payment before the rest reaches the account. Administrative fees cover policy servicing, often as a flat monthly amount. Rider charges pay for extras you added, such as a chronic illness benefit.</p>
+<p>None of these charges pause when the index falls. In a year when the credit is 0 percent, the balance still shrinks by the total charges. Early in the policy, surrender charges add another layer. If you cancel during the surrender period, which typically runs for years, the insurer keeps part of the cash value. The surrender value is what you would actually receive, and in the first years it can sit well below the premiums you paid.</p>
+<p>This structure explains the funding warning that follows IUL everywhere. A policy paid at the minimum premium the illustration allows has little cash value cushion. A run of flat index years, rising cost of insurance and a cap reduction can combine to drain the account. When the cash value can no longer cover the charges, the policy lapses and the death benefit ends. Overfunding early, within the limits discussed below, builds the cushion that carries the policy through flat years. The funding level decides whether the policy performs. There is no single fixed price that makes an IUL work.</p>
+
+<h2>What IUL costs next to term</h2>
+<p>Example pricing shows the scale of the commitment. A MoneyGeek 2026 sample for $500,000 of cover at age 40 put IUL at around $335 a month for a woman and $408 a month for a man. The same sample put 20 year term at about $37 a month for a woman and $44 a month for a man. These are December 2026 examples from one sample, not quotes. Your price depends on your state, age, health, carrier and record, and on how much you choose to fund the policy.</p>
+<table>
+<thead><tr><th>December 2026 example, $500,000 at age 40</th><th>Woman</th><th>Man</th><th>What you get</th></tr></thead>
+<tbody>
+<tr><td>Indexed universal life</td><td>About $335/month</td><td>About $408/month</td><td>Lifetime cover if funded, cash value with indexed credits</td></tr>
+<tr><td>20 year term</td><td>About $37/month</td><td>About $44/month</td><td>Cover for 20 years, no cash value</td></tr>
+</tbody>
+</table>
+<p>The gap is roughly nine times the premium for the same face amount in this example. Part of that extra money buys cover for life instead of twenty years. Part of it funds the cash value. Whether that trade suits your household depends on whether you need cover beyond your working years and whether you will keep paying at the planned level for decades. Our <a href="https://khyberinsurance.github.io/havenlife/blog/converting-term-life-to-permanent.html">guide to converting term life to permanent cover</a> covers the route many people take when they start with term and decide later that they want lifetime cover.</p>
+<p>If the monthly premium itself is the strain, sort the household budget before you sign anything with surrender charges. A simple envelope system helps some families see where the money goes. <a href="https://dastideals.42web.io/">Dasti Deals</a> sells an Envelope Budget OS, and code WELCOME10 takes 10 percent off. Whatever tool you use, test the premium against a bad month, not a good one. Lapsing an IUL in year six usually costs far more than lapsing a term policy.</p>
+
+<h2>Illustrations, AG 49-A and what is actually promised</h2>
+<p>Every IUL sale comes with an illustration, a year by year projection of premiums, credits, charges and cash value. Illustrations are projections. They are not promises, and the credited rate they assume is not guaranteed. The NAIC model regulation known as Actuarial Guideline 49-A, or AG49-A, limits how insurers may present indexed credits in illustrations, including a maximum illustrated rate tied to the account design. The rule exists because earlier illustrations showed steady high credits year after year, a pattern no real index follows.</p>
+<p>Even with AG49-A, read an illustration with suspicion. Ask for three versions. The first can use current caps and charges. The second should use a lower credited rate, which shows how the policy holds up if credits disappoint. The third should show the guaranteed column, with minimum caps and maximum charges. Few policies look attractive in the guaranteed column. That column still tells you what the contract legally promises, which is the right floor for your expectations.</p>
+<p>Also ask what happens to the death benefit design. Some policies pay the face amount alone. Others pay the face amount plus the cash value, which costs more in insurance charges. The choice changes the fee drag over time, so make sure the illustration you are judging matches the design you would actually buy.</p>
+
+<h2>Loans, MEC status and lapse risk</h2>
+<p>The feature that draws many buyers is borrowing against the cash value later in life. Policy loans can be received without income tax when the policy is structured properly, is not a modified endowment contract, and stays in force. Each of those conditions carries weight. A modified endowment contract, or MEC, is a policy funded faster than tax law allows for life insurance. Loans and withdrawals from a MEC get taxed under less favorable rules. Insurers track the funding limit, and a good agent will show you where it sits before you overfund.</p>
+<p>The stay in force condition is the fragile one. If a policy with an outstanding loan lapses, the loan balance can count as income to you, and a tax bill can arrive in the same year the cover disappears. Heavy borrowing late in life, combined with rising cost of insurance, is the usual path to that outcome. This is general information about how these contracts are taxed, not tax advice for your situation. A tax professional who has seen your policy can give you advice that fits your facts.</p>
+<p>Our companion guide on <a href="https://khyberinsurance.github.io/havenlife/blog/borrowing-against-life-insurance-policy-loans.html">borrowing against life insurance</a> explains loan rates, limits and the lapse mechanics in more detail. Read it before you count on loan income in retirement. The loan feature works best when the policy was funded generously for many years and the borrowing stays modest relative to the cash value.</p>
+
+<h2>Who IUL can suit, and who should walk away</h2>
+<p>IUL can suit someone who needs permanent cover for a specific reason, has already used simpler savings options, can fund the policy well above the minimum for many years, and will review statements annually. Estate planning needs, a dependent who will need support for life, or a business succession plan can all create a genuine lifetime need. In those cases the indexed credit is a secondary feature. The permanent death benefit is the reason to buy.</p>
+<p>Walk away if the pitch rests on retirement income alone and you have not priced term cover plus separate investing. Walk away if the premium only works in a good month. Walk away if the agent will not show the guaranteed column, the guaranteed minimum cap, or an illustration at a lower credited rate. Each refusal tells you something about how the policy will be serviced after the sale.</p>
+<p>Whatever you decide, compare at least two carriers on the same face amount and funding level. Caps, charges and surrender schedules differ enough that the comparison changes the answer. Start from the <a href="https://khyberinsurance.github.io/havenlife/">HavenLife Guide homepage</a> calculator to size the cover you need, then browse the <a href="https://khyberinsurance.github.io/havenlife/blog.html">guides index</a> for the cost and policy type background before you talk to an agent.</p>
+
+    </div>
+  </article>
+
+  <!-- FAQ -->
+  <section class="max-w-3xl mx-auto px-4 sm:px-6 pb-10 reveal" aria-label="Frequently asked questions">
+    <h2 class="font-display font-semibold text-3xl tracking-tight mb-5">Frequently asked questions</h2>
+    <div class="space-y-3">
+      
+<details class="faq-item bg-teal-soft rounded-2xl p-5">
+<summary class="text-base">Is indexed universal life the same as investing in the stock market?</summary>
+<p class="mt-3 text-inksoft leading-relaxed">No. Your premium buys an insurance contract, and the insurer credits interest based on index movement, usually the S&amp;P 500 without dividends. You do not own shares or index units. IUL is regulated by state insurance departments as insurance, and it is not a security.</p>
+</details>
+<details class="faq-item bg-teal-soft rounded-2xl p-5">
+<summary class="text-base">Can my cash value fall in a year when the floor is 0 percent?</summary>
+<p class="mt-3 text-inksoft leading-relaxed">Yes. The floor sets the lowest interest credit, usually 0 percent. Cost of insurance, premium loads, administrative fees and rider charges still deduct from the cash value that year. A flat or down index year can therefore end with a smaller balance than it started with.</p>
+</details>
+<details class="faq-item bg-teal-soft rounded-2xl p-5">
+<summary class="text-base">Can the insurer lower my cap after I buy the policy?</summary>
+<p class="mt-3 text-inksoft leading-relaxed">Yes, down to the guaranteed minimum cap in your contract. Current caps in 2026 examples run roughly 9 to 12 percent on accumulation focused products, while one published guaranteed minimum was as low as 0.25 percent. Ask for the guaranteed minimum in writing before you buy, and ask about the company's history of cap changes.</p>
+</details>
+<details class="faq-item bg-teal-soft rounded-2xl p-5">
+<summary class="text-base">How much does IUL cost compared with term life?</summary>
+<p class="mt-3 text-inksoft leading-relaxed">In a MoneyGeek 2026 sample for $500,000 at age 40, IUL ran about $335 a month for a woman and $408 a month for a man, against about $37 and $44 a month for 20 year term. Those are December 2026 examples, not quotes. Your price varies by state, age, health, carrier and how heavily you fund the policy.</p>
+</details>
+<details class="faq-item bg-teal-soft rounded-2xl p-5">
+<summary class="text-base">Are policy loans from an IUL tax free?</summary>
+<p class="mt-3 text-inksoft leading-relaxed">Loans can be received without income tax when the policy is structured properly, is not a modified endowment contract, and stays in force. If a policy with a large loan lapses, tax can become due. This is general information, not tax advice. Take advice on your own policy before borrowing heavily.</p>
+</details>
+
+    </div>
+  </section>
+
+  <!-- Calculator callout -->
+  <section class="max-w-3xl mx-auto px-4 sm:px-6 pb-12 reveal">
+    <div class="bg-teal-deep text-cream rounded-3xl px-6 py-8 sm:px-8 text-center shadow-card">
+      <p class="font-display font-semibold text-2xl sm:text-3xl leading-tight">Not sure what your number is?</p>
+      <p class="mt-2 text-cream/80 leading-relaxed max-w-xl mx-auto">Run the free DIME calculator on the homepage: debts, income, mortgage and education, in about 60 seconds. No email, no signup.</p>
+      <a href="https://khyberinsurance.github.io/havenlife/#calculator" class="mt-5 inline-flex items-center gap-2 bg-amber hover:bg-amber-soft text-ink font-semibold px-5 py-3 rounded-full transition-colors">Find your number
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Related articles -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-14 sm:pb-20 reveal" aria-label="Related guides">
+    <div class="flex items-end justify-between gap-3 mb-6">
+      <h2 class="font-display font-semibold tracking-tight text-3xl">Keep reading</h2>
+      <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="text-sm font-semibold text-teal hover:text-teal-deep transition-colors shrink-0">All guides &rarr;</a>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      
+<a href="https://khyberinsurance.github.io/havenlife/blog/universal-life-insurance-cost-worth-it.html" class="block bg-teal-soft rounded-2xl p-5 hover:shadow-md transition-shadow"><p class="font-bold text-ink mb-1">Universal Life Insurance Costs</p><p class="text-sm text-inksoft">How universal life premiums work, what can go wrong, and when the flexibility is worth paying for.</p></a>
+<a href="https://khyberinsurance.github.io/havenlife/blog/term-vs-whole-life.html" class="block bg-teal-soft rounded-2xl p-5 hover:shadow-md transition-shadow"><p class="font-bold text-ink mb-1">Term vs Whole Life, Honestly Compared</p><p class="text-sm text-inksoft">The cost gap, the cash value trade, and which kind of cover fits your household.</p></a>
+<a href="https://khyberinsurance.github.io/havenlife/blog/borrowing-against-life-insurance-policy-loans.html" class="block bg-teal-soft rounded-2xl p-5 hover:shadow-md transition-shadow"><p class="font-bold text-ink mb-1">Borrowing Against Life Insurance</p><p class="text-sm text-inksoft">How policy loans work, what they cost, and the lapse risk that comes with a large balance.</p></a>
+
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-ink text-paper/75">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="lg:col-span-2">
+        <p class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-full bg-teal text-cream font-display font-semibold text-lg flex items-center justify-center leading-none" aria-hidden="true">H</span>
+          <span class="font-display font-semibold text-xl text-paper">HavenLife <span class="text-teal">Guide</span></span>
+        </p>
+        <p class="mt-4 text-sm leading-relaxed max-w-md">An independent editorial journal about life insurance: honest costs, careful coverage planning and plain-language guides for families, freelancers and new parents. We publish research.</p>
+        <p class="mt-4 text-sm"><span class="text-amber font-semibold">Our promise:</span> no login, no signup, no sales calls — ever.</p>
+      </div>
+      <nav aria-label="Footer categories">
+        <p class="text-paper font-semibold text-sm uppercase tracking-wider mb-3">Categories</p>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Coverage Planning</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Policy Types</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Costs &amp; Underwriting</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Family Protection</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog.html" class="hover:text-paper transition-colors">Work &amp; Income</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer popular guides">
+        <p class="text-paper font-semibold text-sm uppercase tracking-wider mb-3">Popular guides</p>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/how-much-life-insurance-dime.html" class="hover:text-paper transition-colors">How much life insurance do you need?</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/cheapest-1m-term-life-30s.html" class="hover:text-paper transition-colors">Cheapest $1M term life in your 30s</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/life-insurance-cost-per-month.html" class="hover:text-paper transition-colors">Life insurance cost per month</a></li>
+          <li><a href="https://khyberinsurance.github.io/havenlife/blog/term-vs-whole-life.html" class="hover:text-paper transition-colors">Term vs whole life, honestly compared</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mt-10 pt-6 border-t border-paper/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs leading-relaxed">
+      <p>&copy; 2026 HavenLife Guide. All prices shown are examples from December 2026, not quotes.</p>
+      <p>Educational content only. It is not financial advice.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Spacer so content clears the mobile tab bar -->
+<div class="h-16 md:hidden" aria-hidden="true"></div>
+
+<!-- ============ MOBILE BOTTOM TAB BAR ============ -->
+<nav class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-cream/95 backdrop-blur border-t border-line" aria-label="Mobile navigation" style="padding-bottom: env(safe-area-inset-bottom);">
+  <div class="grid grid-cols-4 h-16">
+    <a href="https://khyberinsurance.github.io/havenlife/" class="flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1v-9.5z"/></svg>
+      Home
+    </a>
+    <a href="https://khyberinsurance.github.io/havenlife/blog.html" class="tab-active flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft" aria-current="page">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5v14zM4 19.5A2.5 2.5 0 006.5 22H20v-5"/></svg>
+      Guides
+    </a>
+    <a href="https://khyberinsurance.github.io/havenlife/#tools" class="flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path stroke-linecap="round" d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/></svg>
+      Tools
+    </a>
+    <a href="https://khyberinsurance.github.io/havenlife/#costs" class="flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-inksoft">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M5 7l7-4 7 4M3 13l2-2 2 2 2-2 2 2M13 13l2-2 2 2 2-2 2 2"/></svg>
+      Compare
+    </a>
+  </div>
+</nav>
+
+<script>
+/* Reveal on scroll */
+var revealObserver = new IntersectionObserver(function (entries) {
+  entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(function (el) { revealObserver.observe(el); });
+
+/* Masthead shadow on scroll */
+var masthead = document.getElementById('masthead');
+window.addEventListener('scroll', function () {
+  masthead.style.boxShadow = window.scrollY > 8 ? '0 4px 20px -8px rgba(31,48,44,.25)' : 'none';
+}, { passive: true });
+
+/* FAQ accordions: keep only one open at a time */
+document.querySelectorAll('.faq-item').forEach(function (item) {
+  item.addEventListener('toggle', function () {
+    if (item.open) {
+      document.querySelectorAll('.faq-item').forEach(function (other) { if (other !== item) other.open = false; });
+    }
+  });
+});
+</script>
+</body>
+</html>
